@@ -7,7 +7,9 @@ const fold = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[’‘]
 
 const form = $('#filters');
 const fields = ['q', 'topic', 'who', 'tier'];
-const laws = $$('.law').map((el) => ({ el, text: fold(el.textContent) }));
+// Search a law's words, not its buttons.
+const textOf = (el) => fold([$('summary', el), ...$$('.law-body > :not(.law-foot), .sources', el)].map((part) => part.textContent).join(' '));
+const laws = $$('.law').map((el) => ({ el, text: textOf(el) }));
 const visible = () => laws.filter(({ el }) => !el.hidden).map(({ el }) => el);
 
 // ── Filters

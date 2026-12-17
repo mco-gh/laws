@@ -34,6 +34,13 @@ for (const l of laws) {
   if (!l.does.length || l.compare.length !== 2 || !l.sources.length) throw new Error(`${l.id}: incomplete`);
 }
 
+const repo = 'https://github.com/mco-gh/laws';
+// A new GitHub issue with the law already filled in.
+const report = (l) => `${repo}/issues/new?${new URLSearchParams({
+  title: `${l.title}: `,
+  body: `Law: ${l.title} (${l.year})\nhttps://mco.dev/laws/#${l.id}\n\nWhat's wrong or out of date?\n\n\nA source, if you have one:\n`,
+})}`;
+
 const year = (l) => Number(l.year.match(/\d{4}/)[0]);
 const byYear = (a, b) => year(a) - year(b);
 const count = (f) => laws.filter(f).length;
@@ -58,7 +65,10 @@ const law = (l) => `
             </dl>
             <div class="law-foot">
               <div class="sources"><h5>Sources</h5><ul>${l.sources.map(([t, u]) => `<li>${X(t, u)}</li>`).join('')}</ul></div>
-              <button type="button" class="copy" data-copy="${l.id}" hidden>Copy link</button>
+              <div class="law-actions">
+                <button type="button" class="copy" data-copy="${l.id}" hidden>Copy link</button>
+                <a class="report" href="${esc(report(l))}" target="_blank" rel="noopener" aria-label="Report a problem with ${esc(l.title)}">Report a problem</a>
+              </div>
             </div>
           </div>
         </details>`;
@@ -124,9 +134,14 @@ const html = `<!doctype html>
       <a class="text-link" href="#laws">The laws</a>
       <a class="text-link" href="#apartheid">Apartheid?</a>
       <a class="text-link" href="#method">Method</a>
+      <span class="icons">
+      <a class="icon-btn" href="${repo}" target="_blank" rel="noopener" aria-label="Source code on GitHub" title="Source code on GitHub">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="gh"><path d="M12 2.5a9.5 9.5 0 0 0-3 18.52c.48.09.65-.2.65-.46v-1.6c-2.64.57-3.2-1.27-3.2-1.27-.43-1.1-1.06-1.4-1.06-1.4-.86-.59.07-.58.07-.58.95.07 1.45.98 1.45.98.85 1.45 2.22 1.03 2.76.79.09-.62.33-1.03.6-1.27-2.11-.24-4.33-1.05-4.33-4.7 0-1.04.37-1.89.98-2.55-.1-.24-.42-1.21.09-2.52 0 0 .8-.26 2.61.97a9.1 9.1 0 0 1 4.76 0c1.81-1.23 2.6-.97 2.6-.97.52 1.31.2 2.28.1 2.52.61.66.98 1.51.98 2.55 0 3.66-2.23 4.46-4.35 4.7.34.29.65.87.65 1.76v2.6c0 .26.17.56.66.46A9.5 9.5 0 0 0 12 2.5z"/></svg>
+      </a>
       <button class="icon-btn" type="button" command="show-modal" commandfor="settings" aria-label="Settings">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 4.5v5M6 14.5v5"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
       </button>
+      </span>
     </nav>
   </header>
 
@@ -231,11 +246,12 @@ const html = `<!doctype html>
         <p><strong>The case for each law.</strong> Some of these are the government’s own arguments. Where none was found, the entry gives the argument supporters usually make.</p>
         <p><strong>What may be out of date.</strong> Much of the detail about military orders comes from a 2014 study. The date is given where it matters most.</p>
         <p><strong>What’s missing.</strong> ${X('Adalah’s database', 'https://www.adalah.org/en/law/index')} lists more laws than this site does. Left out are laws on NGOs, boycotts and broadcasting that also affect many other people, laws about symbols such as the flag, and policies that aren’t tied to a law, such as the cancellation of most work permits since October 2023. The conduct of the war in Gaza is outside its scope.</p>
-        <p><strong>Who wrote it.</strong> It was researched and drafted with AI, and no lawyer has reviewed it. It isn’t legal advice. If something looks wrong, check the linked source and <a href="https://mco.dev/">tell Marc</a>.</p>
+        <p><strong>Who wrote it.</strong> It was researched and drafted with AI, and no lawyer has reviewed it. It isn’t legal advice.</p>
+        <p><strong>Found a mistake?</strong> If a fact is wrong, a law has changed or something on the site doesn’t work, please ${X('report it on GitHub', `${repo}/issues/new`)}. Each law also has its own “Report a problem” link. You’ll need a free GitHub account, and reports are public.</p>
       </div>
     </section>
 
-    <footer class="copyright"><p>© 2026 Marc Cohen</p></footer>
+    <footer class="copyright"><p>© 2026 Marc Cohen</p><p>${X('Report a problem', `${repo}/issues/new`)}</p></footer>
   </main>
 
   <dialog id="settings" aria-labelledby="settings-title" closedby="any">

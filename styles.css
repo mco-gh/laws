@@ -63,9 +63,12 @@ h1 mark { background: linear-gradient(var(--hl), var(--hl)) 0 72% / 100% 74% no-
 .text-link:hover, .icon-btn:hover { background: var(--sunken); }
 .icon-btn { display: grid; place-items: center; inline-size: 2.6rem; block-size: 2.6rem; border: 0; border-radius: 50%; background: none; }
 
+a.icon-btn { color: var(--text); }
+.icon-btn .gh { fill: currentColor; stroke: none; }
+.icons { display: flex; }
 @media (max-width: 34rem) {
   .topbar { position: relative; }
-  .icon-btn { position: absolute; inset-block-start: max(0.6rem, env(safe-area-inset-top)); inset-inline-end: 0.7rem; }
+  .icons { position: absolute; inset-block-start: max(0.6rem, env(safe-area-inset-top)); inset-inline-end: 0.7rem; }
 }
 
 /* ───────── Page ───────── */
@@ -148,7 +151,9 @@ thead th { font-size: 0.86rem; color: var(--muted); background: var(--sunken); }
 .filter-foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 1.2rem; }
 .filter-foot p { font-weight: 700; margin-inline-end: auto; }
 .plain, .copy { background: none; border: 0; padding: 0.45rem 0; color: var(--accent); font-weight: 600; }
-.plain:hover, .copy:hover { text-decoration: underline; }
+.law-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.2rem; }
+.report { font-weight: 600; text-decoration: none; padding-block: 0.45rem; }
+.plain:hover, .copy:hover, .report:hover { text-decoration: underline; }
 .topic { margin-block-start: 1.5rem; }
 .topic > h3 { font-size: 1.5rem; }
 .topic > .intro { margin-block: 0.25rem 1rem; }
@@ -212,7 +217,7 @@ dialog::backdrop { background: rgb(0 0 0 / 0.4); }
 @media print {
   :root { color-scheme: light !important; }
   body { font-size: 10.5pt; background: none; }
-  .header-actions, .filters, .copy, .skip, dialog, .apps-link { display: none !important; }
+  .header-actions, .filters, .law-actions, .skip, dialog, .apps-link { display: none !important; }
   main { gap: 2rem; padding: 0; max-inline-size: none; }
   mark { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .law summary, .statute, .compare, .cases article, tr { break-inside: avoid; }

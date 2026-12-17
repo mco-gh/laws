@@ -1,6 +1,6 @@
 // Offline support: network first, falling back to the cached page.
 // Bump VERSION whenever any file below changes.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = `laws-${VERSION}`;
 const ASSETS = [
   './',
