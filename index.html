@@ -1,0 +1,1336 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="canonical" href="https://mco.dev/laws/">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Unequal by Law: Israeli laws and Palestinian rights</title>
+  <meta name="description" content="49 Israeli laws and military orders that treat Palestinians differently: what each one says, what it does, how Israel justifies it and what the courts decided.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Unequal by Law">
+  <meta property="og:title" content="Unequal by Law: Israeli laws and Palestinian rights">
+  <meta property="og:description" content="49 Israeli laws and military orders that treat Palestinians differently: what each one says, what it does, how Israel justifies it and what the courts decided.">
+  <meta property="og:url" content="https://mco.dev/laws/">
+  <meta property="og:image" content="https://mco.dev/laws/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="color-scheme" content="light">
+  <script>
+    try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('laws:scheme') ?? 'light'; } catch {}
+  </script>
+  <meta name="theme-color" content="#f8f8f6">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('./sw.js'));</script>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+  <header class="topbar">
+    <div class="brand-wrap">
+      <a class="brand" href="./"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="12.5" width="17" height="7" rx="1.5" class="hl"/><path d="M5 8h22M8 16h11M5 24h14"/></svg><span>Unequal by Law</span></a>
+      <p class="credit">Made with ❤️ by <a href="https://mco.dev/">Marc</a><a class="apps-link" href="https://mco.dev/apps/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>All apps</a></p>
+    </div>
+    <nav class="header-actions" aria-label="On this page">
+      <a class="text-link" href="#patterns">Analysis</a>
+      <a class="text-link" href="#laws">The laws</a>
+      <a class="text-link" href="#apartheid">Apartheid?</a>
+      <a class="text-link" href="#method">Method</a>
+      <button class="icon-btn" type="button" command="show-modal" commandfor="settings" aria-label="Settings">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 4.5v5M6 14.5v5"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <h1>How Israeli law treats Palestinians <mark>differently</mark></h1>
+      <p class="lede">A close reading of 49 Israeli laws and military orders. Each entry covers what the law does and to whom, how Israel justifies it, and its court history if there is one. Some also quote the law itself, in translation.</p>
+      <ul class="tiers">
+        <li class="text"><a href="?tier=text#laws"><span class="n">14</span><span class="tier-name">Written into the law</span></a><p>The law itself says who gains or loses: Jews, people entitled under the Law of Return, settlers, Israelis as against Palestinian residents, or Palestinian institutions.</p></li>
+        <li class="design"><a href="?tier=design#laws"><span class="n">16</span><span class="tier-name">Neutral words, one target</span></a><p>No group is named, but the trigger, the exemption or the stated purpose picks one out.</p></li>
+        <li class="effect"><a href="?tier=effect#laws"><span class="n">19</span><span class="tier-name">Unequal in practice</span></a><p>The same words apply to everyone. The inequality is in who it’s used on, or who can meet its conditions.</p></li>
+      </ul>
+      <p class="small">Sorting the laws this way is a judgement, made one law at a time. Last checked 17 December 2026.</p>
+    </section>
+
+    <section aria-labelledby="people-h" id="people">
+      <h2 id="people-h">Your rights depend on which group you’re in</h2>
+      <p class="intro">Israel decides a great deal about the lives of everyone in this table. What it owes each of them is different.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Legal position of six groups of people"><table class="people"><thead><tr><th scope="col">Who you are</th><th scope="col">Legal status</th><th scope="col">Votes in Israeli national elections?</th><th scope="col">If accused of a crime</th><th scope="col">Moving around</th></tr></thead><tbody><tr><th scope="row">Jewish citizen living in Israel</th><td data-label="Legal status">Citizen</td><td data-label="Votes in Israeli national elections?">Yes</td><td data-label="If accused of a crime">Civilian court</td><td data-label="Moving around">Israel and most of the West Bank</td></tr><tr><th scope="row">Settler in the West Bank</th><td data-label="Legal status">Citizen</td><td data-label="Votes in Israeli national elections?">Yes, <a href="#settler-vote">by special amendment</a></td><td data-label="If accused of a crime">Civilian court, <a href="#emergency-regulations">by emergency regulation</a></td><td data-label="Moving around">Israel and most of the West Bank</td></tr><tr><th scope="row">Palestinian citizen of Israel</th><td data-label="Legal status">Citizen</td><td data-label="Votes in Israeli national elections?">Yes, though <a href="#section-7a">the parties they vote for are often challenged</a></td><td data-label="If accused of a crime">Civilian court, with <a href="#security-suspects">fewer rights in “security” cases</a></td><td data-label="Moving around">Free to travel, but <a href="#admissions-committees">hundreds of towns can turn them away</a></td></tr><tr><th scope="row">Palestinian in East Jerusalem</th><td data-label="Legal status">Resident, and <a href="#jerusalem-residency">it can be cancelled</a></td><td data-label="Votes in Israeli national elections?">City elections only</td><td data-label="If accused of a crime">Civilian court</td><td data-label="Moving around">Can travel, but living elsewhere risks their residency</td></tr><tr><th scope="row">Palestinian in the West Bank</th><td data-label="Legal status">Listed on <a href="#west-bank-residency">a registry Israel controls</a></td><td data-label="Votes in Israeli national elections?">No</td><td data-label="If accused of a crime"><a href="#military-detention">Military court</a></td><td data-label="Moving around">Needs permits for Israel, East Jerusalem, <a href="#seam-zone">the Seam Zone</a> and <a href="#closed-settlements">settlements</a></td></tr><tr><th scope="row">Palestinian in Gaza</th><td data-label="Legal status">Listed on <a href="#west-bank-residency">a registry Israel controls</a></td><td data-label="Votes in Israeli national elections?">No</td><td data-label="If accused of a crime">Can be held <a href="#unlawful-combatants">without charge</a></td><td data-label="Moving around">Needs Israel’s permission to enter Israel or the West Bank</td></tr></tbody></table></div>
+    </section>
+
+    <section aria-labelledby="patterns-h" id="patterns">
+      <h2 id="patterns-h">Seven ways the system works</h2>
+      <p class="intro">Taken one at a time, many of these laws look narrow. Read together, the same techniques keep coming back.</p>
+      <div class="patterns">
+        <article><h3>One law unlocks the others</h3><div class="prose"><p>The <a href="#law-of-return">Law of Return</a> looks like an immigration law. It also works as a definition of who counts. Someone entitled to immigrate under it isn’t <a href="#foreigners-land">a “foreigner” when it comes to land</a>, isn’t kept out by <a href="#closed-settlements">the closure of settlements</a>, and is covered by <a href="#emergency-regulations">Israeli law in the West Bank</a> even without citizenship.</p><p>So a statute can distinguish between Jews and Palestinians without using either word. Anyone reading only the later law sees a cross-reference.</p></div></article>
+        <article><h3>The law follows the person, not the place</h3><div class="prose"><p>Most criminal law is territorial: the same rules apply to whoever is standing there. In the West Bank, two people on the same street have different <a href="#emergency-regulations">criminal codes</a>, <a href="#military-detention">detention limits</a>, <a href="#settler-vote">voting rights</a>, <a href="#west-bank-planning">planning authorities</a> and <a href="#military-order-101">protest rules</a>.</p><p>The <a href="#family-unification">family unification law</a> shows how this is drafted. It bars residents of “an area”, then excludes the Israeli settlers who live there.</p></div></article>
+        <article><h3>Vague words, handed to officials</h3><div class="prose"><p>Some laws name nobody and give someone discretion. A committee judges <a href="#admissions-committees">“social-cultural fabric”</a>. Ministers pick <a href="#priority-areas">priority areas</a>. Officials decide which <a href="#holy-sites">holy sites</a> to recognise, or whether a teacher <a href="#teacher-dismissal">“identifies” with terrorism</a>.</p><p>That makes unequal treatment hard to prove, because each decision has its own reasons. It tends to show up only in totals: <a href="#priority-areas">553 Jewish towns and four Arab villages</a>, or <a href="#west-bank-state-land">99.76% of land allocations</a>.</p></div></article>
+        <article><h3>“Security” as the dividing line</h3><div class="prose"><p>Many recent laws attach extra consequences to terrorism, and leave the same violence without them when it has another motive. Parents lose <a href="#national-insurance">benefits</a>, a child of 12 can go to <a href="#child-prisoners">prison</a>, and <a href="#security-prisoners">early release</a> disappears.</p><p>Applied evenly, that would also catch Jewish extremists. Several laws avoid it with a second condition: <a href="#revocation-2023">payment from the Palestinian Authority</a>, a definition <a href="#deport-families">borrowed from a law about Palestinian prisoners</a>, or an aim of <a href="#death-penalty">negating the existence of the State of Israel</a>.</p></div></article>
+        <article><h3>Temporary laws that don’t end</h3><div class="prose"><p>The <a href="#emergency-regulations">emergency regulations</a> for the West Bank date from 1967 and now run to 2028. The <a href="#family-unification">family unification ban</a> has been a “temporary order” since 2003, with one lapse in 2021–22. The power to <a href="#security-suspects">hold security suspects longer</a> began as a temporary measure in 2006.</p><p>A temporary label makes a severe measure easier to pass and to defend. Each renewal then treats the last one as normal.</p></div></article>
+        <article><h3>When a court objects, the Knesset rewrites</h3><div class="prose"><p>The Supreme Court does strike down or limit some of these measures. At least four times, a new law on the same subject followed.</p><ul class="rewrites"><li><span>2006: broad immunity from Palestinian damages claims is struck down</span><span><a href="#civil-wrongs">2012: a new amendment limits the claims again</a></span></li><li><span>2017: police are told they can’t hold back citizens’ bodies</span><span><a href="#withheld-bodies">2018: an amendment gives them the power</a></span></li><li><span>2021: benefit cuts for parents are struck down</span><span><a href="#national-insurance">2024: a reworded version passes</a></span></li><li><span>2022: people stripped of citizenship must be given residency</span><span><a href="#revocation-2023">2023: a law provides for deporting them instead</a></span></li></ul></div></article>
+        <article><h3>Take the land, then close the claim</h3><div class="prose"><p>The land laws work in sequence. One <a href="#absentees-property">takes the property</a> of people who fled. One <a href="#land-acquisition">validates seizures</a> after the fact. One makes <a href="#israel-lands">public land non-transferable</a>. One <a href="#expropriation-2010">cuts off requests to return it</a>. And one treats the former owners as <a href="#foreigners-land">“foreign”</a>.</p><p>Read one at a time, several look like ordinary land administration. Read in order, they move property in one direction and then lock the door.</p></div></article>
+      </div>
+    </section>
+
+    <section aria-labelledby="cases-h" id="cases">
+      <h2 id="cases-h">How the laws combine in one life</h2>
+      <p class="intro">The people here are invented. Each step comes from a law on this page.</p>
+      <div class="cases">
+        <article><h3>A village emptied in 1948</h3><p>A family flees a village in the Galilee and shelters in the next town, a few kilometres away.</p><dl><div><dt>1950</dt><dd>They’re inside Israel, but the law calls them <a href="#absentees-property">“absentees”</a>. Their house passes to the state.</dd></div><div><dt>1952</dt><dd>They qualify for <a href="#citizenship-law">citizenship</a> because they stayed. Cousins who crossed into Lebanon don’t.</dd></div><div><dt>1953</dt><dd>Their remaining fields are taken under the <a href="#land-acquisition">Land Acquisition Law</a>.</dd></div><div><dt>2010</dt><dd>An amendment rules out reclaiming land <a href="#expropriation-2010">expropriated more than 25 years ago</a>.</dd></div><div><dt>2011</dt><dd>A community town nearby can reject the grandchildren as <a href="#admissions-committees">a poor fit</a>. The cousins in Lebanon count as <a href="#foreigners-land">“foreign”</a> if they try to buy land. A Jewish buyer from abroad doesn’t.</dd></div></dl></article>
+        <article><h3>A marriage between Haifa and Nablus</h3><p>A Palestinian citizen of Israel marries someone from the West Bank. The two cities are less than 100 km apart.</p><dl><div><dt>Living in Israel</dt><dd>The spouse can’t get <a href="#family-unification">citizenship or residency</a>, with few exceptions. At best they get a permit, if a wife is over 25 or a husband over 35.</dd></div><div><dt>Living in the West Bank</dt><dd>The citizen isn’t on <a href="#west-bank-residency">the Palestinian registry</a>, and the army formally bars Israelis from cities such as Nablus.</dd></div><div><dt>A cousin with a record</dt><dd>Since 2025, <a href="#family-unification">a relative’s security record</a> can be enough for a refusal.</dd></div><div><dt>For comparison</dt><dd>An Israeli who marries a settler from just outside Nablus faces none of this.</dd></div></dl></article>
+        <article><h3>Two men, one road near Hebron</h3><p>A settler and a Palestinian are each accused of a killing there.</p><dl><div><dt>Arrest</dt><dd>The settler falls under <a href="#emergency-regulations">Israeli law</a>. The Palestinian is held under <a href="#military-detention">military orders</a>, with longer waits for a judge and a lawyer.</dd></div><div><dt>If there’s too little evidence</dt><dd>The Palestinian can be held under <a href="#administrative-detention">administrative detention</a>. From late 2024 settlers were exempt by policy. The new defence minister says he’ll reverse that.</dd></div><div><dt>The family</dt><dd>The Palestinian’s <a href="#home-demolition">family home</a> can be demolished.</dd></div><div><dt>Sentence</dt><dd>If the killing is classed as terrorism, the military court’s default is <a href="#death-penalty">death</a>. In the settler’s civilian court it isn’t.</dd></div></dl></article>
+        <article><h3>A teacher in East Jerusalem</h3><p>A Palestinian born in the city studies at a West Bank university and wants to teach at home.</p><dl><div><dt>The degree</dt><dd>For a teaching post, it <a href="#pa-degrees">no longer counts</a>.</dd></div><div><dt>The job</dt><dd>If hired, they can be <a href="#teacher-dismissal">dismissed without a conviction</a> for “identification” with terrorism.</dd></div><div><dt>The alternative</dt><dd>Six UN schools in the city were <a href="#unrwa">closed in 2025</a>.</dd></div><div><dt>Leaving</dt><dd>Taking a job in Ramallah or abroad, and living there, puts their <a href="#jerusalem-residency">residency</a> at risk.</dd></div></dl></article>
+      </div>
+    </section>
+
+    <section aria-labelledby="time-h" id="timeline">
+      <h2 id="time-h">When they were made</h2>
+      <p class="intro">Dated by the earliest law in each entry. The 1950s settled land and citizenship, 1967 brought military rule, and the years since 2010 have added the most. Recent laws are better documented, so these totals describe this list and not everything the Knesset has passed.</p>
+      <ol class="timeline">
+        <li><h3>1940s <span>(2)</span></h3><ul><li class="effect"><a href="#expropriation-2010">Keeping expropriated land</a></li><li class="effect"><a href="#home-demolition">Punitive home demolition</a></li></ul></li>
+        <li><h3>1950s <span>(6)</span></h3><ul><li class="text"><a href="#law-of-return">Law of Return</a></li><li class="text"><a href="#absentees-property">Absentees’ Property Law</a></li><li class="text"><a href="#citizenship-law">Citizenship Law</a></li><li class="effect"><a href="#jerusalem-residency">Revocable residency in East Jerusalem</a></li><li class="effect"><a href="#land-acquisition">Land Acquisition Law</a></li><li class="design"><a href="#israel-lands">National land and the Jewish National Fund</a></li></ul></li>
+        <li><h3>1960s <span>(7)</span></h3><ul><li class="effect"><a href="#unrecognised-villages">Unrecognised Bedouin villages</a></li><li class="design"><a href="#military-order-101">Protest ban in the West Bank</a></li><li class="text"><a href="#emergency-regulations">Two legal systems in one territory</a></li><li class="design"><a href="#west-bank-residency">Who may live in the West Bank</a></li><li class="effect"><a href="#west-bank-state-land">State land in the West Bank</a></li><li class="effect"><a href="#holy-sites">Recognised holy sites</a></li><li class="effect"><a href="#water-order">Military control of water</a></li></ul></li>
+        <li><h3>1970s <span>(5)</span></h3><ul><li class="design"><a href="#jerusalem-property">Reclaiming pre-1948 property in Jerusalem</a></li><li class="text"><a href="#settler-vote">Who votes in the West Bank</a></li><li class="design"><a href="#military-detention">Arrest and trial under military orders</a></li><li class="design"><a href="#west-bank-planning">Planning powers in the West Bank</a></li><li class="effect"><a href="#administrative-detention">Administrative detention</a></li></ul></li>
+        <li><h3>1980s <span>(1)</span></h3><ul><li class="design"><a href="#section-7a">Banning parties and candidates</a></li></ul></li>
+        <li><h3>1990s <span>(2)</span></h3><ul><li class="effect"><a href="#soldier-benefits">Benefits tied to military service</a></li><li class="text"><a href="#closed-settlements">Settlements closed to Palestinians</a></li></ul></li>
+        <li><h3>2000s <span>(6)</span></h3><ul><li class="effect"><a href="#unlawful-combatants">Unlawful Combatants Law</a></li><li class="text"><a href="#family-unification">Ban on family unification</a></li><li class="text"><a href="#seam-zone">Permits to reach your own land</a></li><li class="effect"><a href="#security-suspects">Fewer rights for “security” suspects</a></li><li class="design"><a href="#bedouin-council">Postponing local elections in Bedouin villages</a></li><li class="effect"><a href="#priority-areas">National priority areas</a></li></ul></li>
+        <li><h3>2010s <span>(13)</span></h3><ul><li class="design"><a href="#disengagement-amnesty">Amnesty for one kind of protester</a></li><li class="text"><a href="#foreigners-land">Who counts as “foreign” for land</a></li><li class="design"><a href="#admissions-committees">Admissions Committees Law</a></li><li class="design"><a href="#nakba-law">Nakba Law</a></li><li class="text"><a href="#civil-wrongs">No compensation for residents of “enemy territory”</a></li><li class="effect"><a href="#threshold">The 3.25% election threshold</a></li><li class="design"><a href="#national-insurance">Cutting off benefits for security offences</a></li><li class="design"><a href="#mk-expulsion">Expelling members of the Knesset</a></li><li class="effect"><a href="#counter-terrorism">Speech offences in the Counter-Terrorism Law</a></li><li class="effect"><a href="#kaminitz-law">Kaminitz Law</a></li><li class="effect"><a href="#withheld-bodies">Holding back the dead</a></li><li class="text"><a href="#nation-state">Nation-State Law</a></li><li class="effect"><a href="#security-prisoners">Separate rules for “security prisoners”</a></li></ul></li>
+        <li><h3>2020s <span>(7)</span></h3><ul><li class="text"><a href="#revocation-2023">Stripping citizenship over Palestinian Authority payments</a></li><li class="design"><a href="#deport-families">Deporting relatives of attackers</a></li><li class="design"><a href="#teacher-dismissal">Firing teachers and defunding schools</a></li><li class="effect"><a href="#child-prisoners">Prison for 12-year-olds</a></li><li class="design"><a href="#unrwa">Shutting down UNRWA</a></li><li class="text"><a href="#death-penalty">Death Penalty for Terrorists Law</a></li><li class="text"><a href="#pa-degrees">Ban on teachers with Palestinian degrees</a></li></ul></li>
+      </ol>
+      <p class="key"><span class="text">Written into the law</span><span class="design">Neutral words, one target</span><span class="effect">Unequal in practice</span></p>
+    </section>
+
+    <section aria-labelledby="reach-h" id="reach">
+      <h2 id="reach-h">Which laws reach whom</h2>
+      <p class="intro">How many laws on this site affect each group, by subject. Many affect more than one. Choose a number to see them.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Number of laws affecting each group, by subject"><table class="reach"><thead><tr><th scope="col">Group</th><th scope="col">Citizenship, residency and family</th><th scope="col">Land and housing</th><th scope="col">Voting and representation</th><th scope="col">Speech, memory and protest</th><th scope="col">Courts, detention and punishment</th><th scope="col">Work, school, welfare and movement</th></tr></thead><tbody><tr><th scope="row">Palestinian citizens of Israel</th><td data-label="Citizenship, residency and family"><a href="?topic=status&amp;who=citizens#laws" style="--s:6" aria-label="6 laws: Palestinian citizens of Israel, Citizenship, residency and family">6</a></td><td data-label="Land and housing"><a href="?topic=land&amp;who=citizens#laws" style="--s:7" aria-label="7 laws: Palestinian citizens of Israel, Land and housing">7</a></td><td data-label="Voting and representation"><a href="?topic=vote&amp;who=citizens#laws" style="--s:4" aria-label="4 laws: Palestinian citizens of Israel, Voting and representation">4</a></td><td data-label="Speech, memory and protest"><a href="?topic=speech&amp;who=citizens#laws" style="--s:5" aria-label="5 laws: Palestinian citizens of Israel, Speech, memory and protest">5</a></td><td data-label="Courts, detention and punishment"><a href="?topic=justice&amp;who=citizens#laws" style="--s:6" aria-label="6 laws: Palestinian citizens of Israel, Courts, detention and punishment">6</a></td><td data-label="Work, school, welfare and movement"><a href="?topic=economy&amp;who=citizens#laws" style="--s:4" aria-label="4 laws: Palestinian citizens of Israel, Work, school, welfare and movement">4</a></td></tr><tr><th scope="row">Palestinians in East Jerusalem</th><td data-label="Citizenship, residency and family"><a href="?topic=status&amp;who=jerusalem#laws" style="--s:5" aria-label="5 laws: Palestinians in East Jerusalem, Citizenship, residency and family">5</a></td><td data-label="Land and housing"><a href="?topic=land&amp;who=jerusalem#laws" style="--s:3" aria-label="3 laws: Palestinians in East Jerusalem, Land and housing">3</a></td><td data-label="Voting and representation"><a href="?topic=vote&amp;who=jerusalem#laws" style="--s:1" aria-label="1 law: Palestinians in East Jerusalem, Voting and representation">1</a></td><td data-label="Speech, memory and protest"><a href="?topic=speech&amp;who=jerusalem#laws" style="--s:2" aria-label="2 laws: Palestinians in East Jerusalem, Speech, memory and protest">2</a></td><td data-label="Courts, detention and punishment"><a href="?topic=justice&amp;who=jerusalem#laws" style="--s:7" aria-label="7 laws: Palestinians in East Jerusalem, Courts, detention and punishment">7</a></td><td data-label="Work, school, welfare and movement"><a href="?topic=economy&amp;who=jerusalem#laws" style="--s:3" aria-label="3 laws: Palestinians in East Jerusalem, Work, school, welfare and movement">3</a></td></tr><tr><th scope="row">Palestinians in the West Bank</th><td data-label="Citizenship, residency and family"><a href="?topic=status&amp;who=westbank#laws" style="--s:3" aria-label="3 laws: Palestinians in the West Bank, Citizenship, residency and family">3</a></td><td data-label="Land and housing"><a href="?topic=land&amp;who=westbank#laws" style="--s:3" aria-label="3 laws: Palestinians in the West Bank, Land and housing">3</a></td><td data-label="Voting and representation"><a href="?topic=vote&amp;who=westbank#laws" style="--s:1" aria-label="1 law: Palestinians in the West Bank, Voting and representation">1</a></td><td data-label="Speech, memory and protest"><a href="?topic=speech&amp;who=westbank#laws" style="--s:1" aria-label="1 law: Palestinians in the West Bank, Speech, memory and protest">1</a></td><td data-label="Courts, detention and punishment"><a href="?topic=justice&amp;who=westbank#laws" style="--s:8" aria-label="8 laws: Palestinians in the West Bank, Courts, detention and punishment">8</a></td><td data-label="Work, school, welfare and movement"><a href="?topic=economy&amp;who=westbank#laws" style="--s:5" aria-label="5 laws: Palestinians in the West Bank, Work, school, welfare and movement">5</a></td></tr><tr><th scope="row">Palestinians in Gaza</th><td data-label="Citizenship, residency and family"><a href="?topic=status&amp;who=gaza#laws" style="--s:2" aria-label="2 laws: Palestinians in Gaza, Citizenship, residency and family">2</a></td><td data-label="Land and housing"><a href="?topic=land&amp;who=gaza#laws" style="--s:1" aria-label="1 law: Palestinians in Gaza, Land and housing">1</a></td><td data-label="Voting and representation"><a href="?topic=vote&amp;who=gaza#laws" style="--s:1" aria-label="1 law: Palestinians in Gaza, Voting and representation">1</a></td><td data-label="Speech, memory and protest"><span class="none">0</span></td><td data-label="Courts, detention and punishment"><a href="?topic=justice&amp;who=gaza#laws" style="--s:4" aria-label="4 laws: Palestinians in Gaza, Courts, detention and punishment">4</a></td><td data-label="Work, school, welfare and movement"><a href="?topic=economy&amp;who=gaza#laws" style="--s:2" aria-label="2 laws: Palestinians in Gaza, Work, school, welfare and movement">2</a></td></tr><tr><th scope="row">Palestinian refugees</th><td data-label="Citizenship, residency and family"><a href="?topic=status&amp;who=refugees#laws" style="--s:4" aria-label="4 laws: Palestinian refugees, Citizenship, residency and family">4</a></td><td data-label="Land and housing"><a href="?topic=land&amp;who=refugees#laws" style="--s:4" aria-label="4 laws: Palestinian refugees, Land and housing">4</a></td><td data-label="Voting and representation"><span class="none">0</span></td><td data-label="Speech, memory and protest"><span class="none">0</span></td><td data-label="Courts, detention and punishment"><span class="none">0</span></td><td data-label="Work, school, welfare and movement"><a href="?topic=economy&amp;who=refugees#laws" style="--s:1" aria-label="1 law: Palestinian refugees, Work, school, welfare and movement">1</a></td></tr></tbody></table></div>
+    </section>
+
+    <section aria-labelledby="laws-h" id="laws">
+      <h2 id="laws-h">The laws</h2>
+      <form class="filters" id="filters" role="search" hidden>
+        <div class="field"><label for="q">Search the text</label><input type="search" id="q" name="q" autocomplete="off" spellcheck="false" placeholder="For example, Jerusalem"></div>
+        <div class="field"><label for="topic">Subject</label><select id="topic" name="topic"><option value="">All subjects</option><option value="status">Citizenship, residency and family</option><option value="land">Land and housing</option><option value="vote">Voting and representation</option><option value="speech">Speech, memory and protest</option><option value="justice">Courts, detention and punishment</option><option value="economy">Work, school, welfare and movement</option></select></div>
+        <div class="field"><label for="who">Who it affects</label><select id="who" name="who"><option value="">All groups</option><option value="citizens">Palestinian citizens of Israel</option><option value="jerusalem">Palestinians in East Jerusalem</option><option value="westbank">Palestinians in the West Bank</option><option value="gaza">Palestinians in Gaza</option><option value="refugees">Palestinian refugees</option></select></div>
+        <div class="field"><label for="tier">How it discriminates</label><select id="tier" name="tier"><option value="">All kinds</option><option value="text">Written into the law</option><option value="design">Neutral words, one target</option><option value="effect">Unequal in practice</option></select></div>
+        <div class="filter-foot"><p id="result" role="status">49 laws</p><button type="reset" class="plain" id="clear" hidden>Clear filters</button><button type="button" class="plain" id="toggle-all">Open all</button></div>
+      </form>
+      
+      <section class="topic" aria-labelledby="t-status">
+        <h3 id="t-status">Citizenship, residency and family</h3>
+        <p class="intro">Who may belong, who may bring a spouse home, and whose status can be taken away.</p>
+        <details class="law text" id="law-of-return" data-tier="text" data-topic="status" data-who="refugees citizens">
+          <summary>
+            <span class="law-year">1950</span>
+            <span class="law-head"><h4>Law of Return</h4><span class="law-sum">Gives every Jew in the world the right to immigrate. Palestinians who were born in the country and fled or were expelled have no such right.</span></span>
+            <span class="tier">In the text</span>
+          </summary>
+          <div class="law-body">
+            
+            <figure class="statute"><blockquote><p><mark>Every Jew has the right</mark> to come to this country as an oleh.</p></blockquote><figcaption>Section 1. An oleh is a Jewish immigrant.</figcaption></figure>
+            <div class="prose"><p>The right doesn’t depend on being born in the country or having family there. Since 1970 it has also covered the child, grandchild and spouse of a Jew, and the spouses of those children and grandchildren.</p><p>Israel has no equivalent law for Palestinian refugees or their descendants. The law also reaches far beyond immigration: later statutes and military orders use “entitled under the Law of Return” as the test for who may lease land, enter a settlement or be tried in a civilian court.</p></div>
+            <dl class="compare"><div><dt>A Jew born in New York</dt><dd>May immigrate and become a citizen, with no earlier tie to the country.</dd></div><div><dt>A Palestinian born in Haifa in 1947 whose family fled</dt><dd>Has no right under Israeli law to return.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Supporters see it as the reason the state exists: a guaranteed refuge after centuries of persecution and the Holocaust. They add that other countries also favour immigrants with ancestral ties.</dd></div>
+              
+              <div><dt>Status</dt><dd>In force. Widened in 1970 to children, grandchildren and spouses.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian refugees, Palestinian citizens of Israel</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/uploads/oldfiles/Public/files/Discriminatory-Laws-Database/English/36-Law-of-Return-1950.pdf" target="_blank" rel="noopener">Law of Return, with amendments (translation)</a></li><li><a href="https://www.adalah.org/en/law/view/537" target="_blank" rel="noopener">Adalah database entry</a></li></ul></div>
+              <button type="button" class="copy" data-copy="law-of-return" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law text" id="citizenship-law" data-tier="text" data-topic="status" data-who="citizens refugees">
+          <summary>
+            <span class="law-year">1952</span>
+            <span class="law-head"><h4>Citizenship Law</h4><span class="law-sum">Created two routes to citizenship after 1948: an automatic one for Jews, and a conditional one for Palestinians that shut out those who had fled.</span></span>
+            <span class="tier">In the text</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Also translated as the Nationality Law</p>
+            <figure class="statute"><blockquote><p><mark>Every ’oleh under the Law of Return</mark> … shall become an Israel national. … A person who, immediately before the establishment of the State, was <mark>a Palestinian citizen</mark> … shall become an Israel national … if … he was in Israel … <mark>from the day of the establishment of the State</mark> to the day of the coming into force of this Law, or entered Israel legally during that period.</p></blockquote><figcaption>Sections 2(a) and 3(a), as enacted</figcaption></figure>
+            <div class="prose"><p>Jews became citizens “by return”. Palestinians had to qualify by “residence”: registration as an inhabitant by 1 March 1952, and presence in Israel from its founding until the law took effect, or legal entry in between.</p><p>Anyone who had fled or been driven across the lines during the war failed that test, even if they had held Palestinian citizenship and owned a home inside what became Israel.</p></div>
+            <dl class="compare"><div><dt>Jewish immigrant, 1952</dt><dd>Citizen on arrival.</dd></div><div><dt>Palestinian refugee, 1952</dt><dd>Former Palestinian citizenship counted for nothing without continuous presence.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The residence rule did give citizenship to many of the Palestinians who remained, and children of citizens are citizens by birth, whoever their parents are.</dd></div>
+              
+              <div><dt>Status</dt><dd>In force. Conditions for Palestinians who stayed were eased in 1980.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel, Palestinian refugees</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/uploads/oldfiles/Public/files/Discriminatory-Laws-Database/English/37-Citizenship-Law-1952.pdf" target="_blank" rel="noopener">Nationality Law, 1952 (translation)</a></li><li><a href="https://en.wikipedia.org/wiki/History_of_Palestinian_nationality" target="_blank" rel="noopener">Wikipedia: History of Palestinian nationality</a></li></ul></div>
+              <button type="button" class="copy" data-copy="citizenship-law" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law effect" id="jerusalem-residency" data-tier="effect" data-topic="status" data-who="jerusalem">
+          <summary>
+            <span class="law-year">1952 / 1967</span>
+            <span class="law-head"><h4>Revocable residency in East Jerusalem</h4><span class="law-sum">Treats Palestinians born in East Jerusalem as if they had immigrated there. The state can cancel their right to live in the city.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Entry into Israel Law</p>
+            <figure class="statute"><blockquote><p>The Minister of the Interior <mark>may at his discretion</mark> … <mark>cancel any permit of residence</mark> granted under this Law.</p></blockquote><figcaption>Section 11(a)</figcaption></figure>
+            <div class="prose"><p>After annexing East Jerusalem in 1967, Israel gave its Palestinian inhabitants permanent residency, a status designed for foreigners, instead of citizenship.</p><p>Since the mid-1990s, residents have had to show that Jerusalem is their “center of life”. Studying or working abroad, or moving to a West Bank suburb, can cost them their status. The Interior Ministry counted at least 14,595 revocations between 1967 and the end of 2016.</p><p>A 2018 amendment added “breach of loyalty” as a ground.</p></div>
+            <dl class="compare"><div><dt>Jewish Jerusalemite who moves abroad for ten years</dt><dd>Remains a citizen and can come home at any time.</dd></div><div><dt>Palestinian Jerusalemite who does the same</dt><dd>Risks permanently losing the right to live in their birthplace.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Israel says residents may apply for citizenship, and that residency naturally lapses when people settle elsewhere. Most don’t apply, since it means pledging allegiance to a state whose annexation they reject. Human Rights Watch reported in 2017 that of about 15,000 who had applied since 2003, fewer than 6,000 had been approved.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>A 1988 Supreme Court decision is the basis for the “center of life” test. In 2017 the court said Palestinian Jerusalemites have a “special status” as native-born residents, which officials should take into account.</dd></div>
+              <div><dt>Status</dt><dd>In force. Loyalty-based powers were added in 2018 and 2023.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in East Jerusalem</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/uploads/oldfiles/Public/files/Discriminatory-Laws-Database/English/40-Entry-into-Israel-Law-1952.pdf" target="_blank" rel="noopener">Entry into Israel Law, 1952 (translation)</a></li><li><a href="https://www.hrw.org/news/2017/08/08/israel-jerusalem-palestinians-stripped-status" target="_blank" rel="noopener">Human Rights Watch: Jerusalem Palestinians stripped of status (2017)</a></li><li><a href="https://www.jurist.org/news/2018/03/israel-parliament-passes-controversial-breach-of-trust-residency-laws" target="_blank" rel="noopener">Jurist on the 2018 amendment</a></li></ul></div>
+              <button type="button" class="copy" data-copy="jerusalem-residency" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law design" id="west-bank-residency" data-tier="design" data-topic="status" data-who="westbank gaza refugees">
+          <summary>
+            <span class="law-year">1967</span>
+            <span class="law-head"><h4>Who may live in the West Bank</h4><span class="law-sum">Israel controls the registry that decides which Palestinians may live in the occupied territory. Israelis may move there without needing anyone’s permission.</span></span>
+            <span class="tier">By design</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Closed-area and anti-infiltration military orders; the population registry</p>
+            
+            <div class="prose"><p>About 270,000 Palestinians who were away when the army took its census in 1967 were left off the registry, and many were then barred from coming back. Another 130,000 or so later had their residency cancelled.</p><p>In 2000 Israel froze family reunification, so a Palestinian whose spouse isn’t registered usually can’t live with them there legally. A 2010 order makes anyone present without a permit an “infiltrator” who can be imprisoned. The army said it wouldn’t be used against Israelis.</p></div>
+            <dl class="compare"><div><dt>Israeli who moves from Tel Aviv to a settlement</dt><dd>Needs no permit in practice, and may get financial incentives.</dd></div><div><dt>Palestinian who moves from Jordan to join a spouse in Ramallah</dt><dd>Needs Israel’s approval, which has been frozen for long periods.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Israel has described reunification approvals as goodwill gestures and not as a right, and has justified restrictions on security grounds.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>In May 2012 the High Court rejected a petition of principle against the procedure that blocks moves from Gaza to the West Bank.</dd></div>
+              <div><dt>Status</dt><dd>In force. As described by ACRI in 2014.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in the West Bank, Palestinians in Gaza, Palestinian refugees</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://law.acri.org.il/en/wp-content/uploads/2015/02/Two-Systems-of-Law-English-FINAL.pdf" target="_blank" rel="noopener">Association for Civil Rights in Israel, “One Rule, Two Legal Systems” (2014), pp. 115–120</a></li></ul></div>
+              <button type="button" class="copy" data-copy="west-bank-residency" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law text" id="family-unification" data-tier="text" data-topic="status" data-who="citizens jerusalem westbank gaza">
+          <summary>
+            <span class="law-year">2003 / 2022</span>
+            <span class="law-head"><h4>Ban on family unification</h4><span class="law-sum">Bars Palestinians from the West Bank and Gaza from becoming citizens or residents through marriage to an Israeli. Settlers in the same territory are exempt by name.</span></span>
+            <span class="tier">In the text</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Citizenship and Entry into Israel Law (Temporary Order)</p>
+            <figure class="statute"><blockquote><p>“inhabitant of an area” – anyone registered in the population register of the area and anyone residing in the area … <mark>excluding an inhabitant of an Israeli settlement in the area</mark>. … the Interior Minister <mark>shall not grant an inhabitant of an area … citizenship</mark>.</p></blockquote><figcaption>Sections 2 and 3, 2022 law. The “area” is the West Bank and Gaza.</figcaption></figure>
+            <div class="prose"><p>The Israelis it affects are overwhelmingly Palestinian citizens and Jerusalem residents, since they are the ones who marry Palestinians from the territories. Couples must live apart, move, or rely on permits.</p><p>The minister may approve a stay permit for a husband over 35 or a wife over 25, and in narrow humanitarian cases. A stay permit isn’t residency or citizenship.</p><p>A July 2025 amendment added categorical refusals based on the security record of relatives, reaching as far as cousins, aunts and uncles for new permits. It also doubled the maximum prison term for unlawful entry from the territories, from one year to two.</p></div>
+            <dl class="compare"><div><dt>Israeli who marries a settler from Ariel</dt><dd>No restriction. The law leaves settlers out of its definition.</dd></div><div><dt>Israeli who marries a Palestinian from Nablus, nearby</dt><dd>The spouse can’t become a citizen or, with few exceptions, a resident.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The law was passed during the Second Intifada. The state told the Supreme Court that 26 people who had received status through marriage were involved in terror. The 2022 version also says it takes into account “the fact that Israel is a Jewish and democratic state”.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>Upheld 6–5 in 2006 and 6–5 again in 2012. In the first case Court President Aharon Barak, in the minority, held that the blanket ban violated the equality of Arab citizens. New petitions led to an order in July 2024 requiring the state to justify the law, and they have since been heard. This site found no ruling yet.</dd></div>
+              <div><dt>Status</dt><dd>Temporary, renewed. Extended in March 2026, until 14 March 2027.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel, Palestinians in East Jerusalem, Palestinians in the West Bank, Palestinians in Gaza</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/uploads/uploads/The_Citizenship_and_Entry_into_Israel_Law_Eng_150322.pdf" target="_blank" rel="noopener">Citizenship and Entry into Israel Law, 2022 (translation)</a></li><li><a href="https://versa.cardozo.yu.edu/sites/default/files/upload/opinions/Adalah%20Legal%20Centre%20for%20Arab%20Minority%20Rights%20in%20Israel%20v.%20Minister%20of%20Interior.pdf" target="_blank" rel="noopener">Supreme Court, HCJ 7052/03 (full judgment in English)</a></li><li><a href="https://www.israelnationalnews.com/news/437748" target="_blank" rel="noopener">Israel National News on the 2026 extension and hearing</a></li><li><a href="https://www.adalah.org/uploads/uploads/Discriminatory%20Laws%20Report%2024.11.25%20Final.pdf" target="_blank" rel="noopener">Adalah, “Post-7 October: A New Wave of Anti-Palestinian Israeli Laws” (2025)</a></li></ul></div>
+              <button type="button" class="copy" data-copy="family-unification" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law text" id="nation-state" data-tier="text" data-topic="status" data-who="citizens jerusalem westbank refugees">
+          <summary>
+            <span class="law-year">2018</span>
+            <span class="law-head"><h4>Nation-State Law</h4><span class="law-sum">States that national self-determination in Israel belongs to Jews alone, and makes Jewish settlement a national value.</span></span>
+            <span class="tier">In the text</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Basic Law: Israel – The Nation State of the Jewish People</p>
+            <figure class="statute"><blockquote><p>The realization of the right to national self-determination in the State of Israel is <mark>exclusive to the Jewish People</mark>. … The State views the development of <mark>Jewish settlement as a national value</mark>, and shall act to encourage and promote its establishment and consolidation.</p></blockquote><figcaption>Sections 1(c) and 7</figcaption></figure>
+            <div class="prose"><p>Hebrew becomes the state’s language. Arabic, until then treated as an official language, gets “a special status”, with a clause saying its existing position in practice isn’t harmed.</p><p>The law never mentions equality, democracy or the rights of minorities.</p></div>
+            <dl class="compare"><div><dt>Jewish citizens, and Jews abroad</dt><dd>Hold a collective national right, written into a Basic Law.</dd></div><div><dt>Palestinian citizens, about a fifth of the population</dt><dd>Hold individual rights, but no recognised collective claim in the state they’re citizens of.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Supporters say it describes what Israel has always been, resembles clauses in some European constitutions, and takes away no individual rights.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>Upheld 10–1 in July 2021. The majority said that although the law doesn’t mention equality, equality remains a fundamental principle. Justice George Karra dissented, writing that the law “denies the core of the democratic identity of the state”.</dd></div>
+              <div><dt>Status</dt><dd>In force. A Basic Law, Israel’s equivalent of constitutional law.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel, Palestinians in East Jerusalem, Palestinians in the West Bank, Palestinian refugees</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://main.knesset.gov.il/EN/activity/documents/BasicLawsPDF/BasicLawNationState.pdf" target="_blank" rel="noopener">Full text (Knesset translation)</a></li><li><a href="https://www.loc.gov/item/global-legal-monitor/2021-07-27/israel-supreme-court-affirms-constitutionality-of-basic-law-israel-nation-state-of-the-jewish-people/" target="_blank" rel="noopener">Library of Congress summary of the 2021 ruling</a></li></ul></div>
+              <button type="button" class="copy" data-copy="nation-state" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law text" id="revocation-2023" data-tier="text" data-topic="status" data-who="citizens jerusalem">
+          <summary>
+            <span class="law-year">2023</span>
+            <span class="law-head"><h4>Stripping citizenship over Palestinian Authority payments</h4><span class="law-sum">Lets a court strip citizenship from people convicted of terrorism, but only if they received Palestinian Authority money. In practice, that condition doesn’t reach Jewish offenders.</span></span>
+            <span class="tier">In the text</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Law for Revocation of Citizenship or Residency of a Terrorist who Receives Compensation for Carrying out a Terrorist Act</p>
+            <figure class="statute"><blockquote><p>… deporting those who have been sentenced to actual imprisonment following a conviction for a terrorist act, and have been proven to have received compensation for the act <mark>from the Palestinian Authority</mark> or on its behalf … and justify the severance of their connection to Israel and their deportation <mark>to the territories of the Palestinian Authority</mark>.</p></blockquote><figcaption>Section 1 (purpose)</figcaption></figure>
+            <div class="prose"><p>Once the Interior Minister is satisfied that the conditions are met and asks, the court must revoke citizenship unless it records special circumstances. It has 30 days to decide.</p><p>The person is then deported to Palestinian Authority territory at the end of their sentence. The law applies even if it leaves them with no citizenship anywhere.</p></div>
+            <dl class="compare"><div><dt>Jewish citizen convicted of terrorism</dt><dd>Serves the sentence. This law doesn’t reach them.</dd></div><div><dt>Palestinian citizen convicted of terrorism who received PA payments</dt><dd>Serves the sentence, then can lose citizenship and be deported.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The state argues that taking payment from the Palestinian Authority for an attack shows allegiance to it, and that such payments reward terrorism.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>In 2022 the Supreme Court upheld an earlier power to revoke citizenship for “breach of loyalty”, but said anyone left stateless must be given residency. Adalah argues that the 2023 law was written to get around that safeguard.</dd></div>
+              <div><dt>Status</dt><dd>In force. First deportation orders announced on 10 February 2026.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel, Palestinians in East Jerusalem</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/uploads/uploads/Translation_Law_Revocation_Citizenship_Residency_15_February_2023.pdf" target="_blank" rel="noopener">Text of the 2023 law (translation)</a></li><li><a href="https://www.adalah.org/en/content/view/11524" target="_blank" rel="noopener">Adalah on the first deportation orders (February 2026)</a></li><li><a href="https://www.adalah.org/en/content/view/10661" target="_blank" rel="noopener">Adalah on the 2022 ruling</a></li></ul></div>
+              <button type="button" class="copy" data-copy="revocation-2023" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law design" id="deport-families" data-tier="design" data-topic="status" data-who="citizens jerusalem">
+          <summary>
+            <span class="law-year">2024</span>
+            <span class="law-head"><h4>Deporting relatives of attackers</h4><span class="law-sum">Lets a minister expel close relatives of someone classed as a terrorist, including Israeli citizens, to Gaza or elsewhere.</span></span>
+            <span class="tier">By design</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Deportation of Families of Terrorists Law</p>
+            
+            <div class="prose"><p>A relative can be expelled if the minister is convinced that they knew or should have known of a planned attack and didn’t report it, or that they expressed support for it. Citizens can be expelled for 7 to 15 years and residents for 10 to 20.</p><p>The definition of “terrorist operative” is borrowed from a 2018 law about Palestinian Authority payments to prisoners. It covers people held without charge as well as people convicted.</p></div>
+            <dl class="compare"><div><dt>Relatives of a Jewish attacker</dt><dd>The borrowed definition was written for Palestinian prisoners, so in practice they’re out of reach.</dd></div><div><dt>Relatives of a Palestinian attacker</dt><dd>Can be expelled by ministerial order without being convicted of anything.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Sponsors say the threat of expulsion will deter attackers who care about their families.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>The Knesset’s own legal advisers warned that the High Court might see the law as collective punishment. By November 2025 Adalah had counted three orders, all against residents of East Jerusalem.</dd></div>
+              <div><dt>Status</dt><dd>In force. Passed 61–41 on 7 November 2024.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel, Palestinians in East Jerusalem</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.timesofisrael.com/despite-constitutional-concerns-knesset-passes-law-on-deporting-terrorists-relatives/" target="_blank" rel="noopener">Times of Israel on the vote and the legal advice</a></li><li><a href="https://www.adalah.org/uploads/uploads/Discriminatory%20Laws%20Report%2024.11.25%20Final.pdf" target="_blank" rel="noopener">Adalah, “Post-7 October: A New Wave of Anti-Palestinian Israeli Laws” (2025)</a></li></ul></div>
+              <button type="button" class="copy" data-copy="deport-families" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+      </section>
+      <section class="topic" aria-labelledby="t-land">
+        <h3 id="t-land">Land and housing</h3>
+        <p class="intro">How land passed to the state, who may reclaim it, and who decides where people can build and live.</p>
+        <details class="law effect" id="expropriation-2010" data-tier="effect" data-topic="land" data-who="citizens">
+          <summary>
+            <span class="law-year">1943 / 2010</span>
+            <span class="law-head"><h4>Keeping expropriated land</h4><span class="law-sum">Lets the state keep land it took for a public purpose even if it never used it for that purpose, and blocks most claims to get it back.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Land (Acquisition for Public Purposes) Ordinance, Amendment No. 10</p>
+            
+            <div class="prose"><p>The state has 17 years to use the land. An owner can’t reclaim it at all once it has passed to a third party, or once 25 years have gone by.</p><p>Most Palestinian land inside Israel was taken longer ago than that, and large tracts have passed to bodies such as the Jewish National Fund. So a rule written for everyone closed the door mainly on one group of claims.</p></div>
+            <dl class="compare"><div><dt>Owner whose land was taken recently</dt><dd>Can ask for it back if the state never uses it.</dd></div><div><dt>Palestinian family whose land was taken in the 1950s to 1970s</dt><dd>Too late, even if the land has stood empty.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>States commonly limit how long expropriations can be challenged, so that planners and later owners have certainty.</dd></div>
+              
+              <div><dt>Status</dt><dd>In force.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/en/law/view/502" target="_blank" rel="noopener">Adalah database entry</a></li></ul></div>
+              <button type="button" class="copy" data-copy="expropriation-2010" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law text" id="absentees-property" data-tier="text" data-topic="land" data-who="refugees citizens jerusalem">
+          <summary>
+            <span class="law-year">1950</span>
+            <span class="law-head"><h4>Absentees’ Property Law</h4><span class="law-sum">Transferred the homes, land and bank accounts of Palestinians who fled or were expelled in 1948 to a state custodian.</span></span>
+            <span class="tier">In the text</span>
+          </summary>
+          <div class="law-body">
+            
+            <figure class="statute"><blockquote><p>“absentee” means – a person who … was a legal owner of any property situated in the area of Israel … and who, at any time during the said period … <mark>was a Palestinian citizen and left his ordinary place of residence in Palestine</mark> for a place outside Palestine before … 1st September, 1948; or for a place in Palestine held at the time by forces which sought to prevent the establishment of the State of Israel.</p></blockquote><figcaption>Section 1(b)</figcaption></figure>
+            <div class="prose"><p>The reason for leaving didn’t matter. A family that fled shelling for a few weeks could lose its property just as one that moved away for good did.</p><p>It also covered people who never left the country. Palestinians displaced to another town inside Israel could be citizens of the state and still “absent” from their own homes. They’re known as present absentees.</p></div>
+            <dl class="compare"><div><dt>Jewish owner displaced in 1948 from East Jerusalem</dt><dd>A 1970 law provides for the property’s return (see the next entry).</dd></div><div><dt>Palestinian owner displaced in 1948 from West Jerusalem</dt><dd>The property passed to the state and, as a rule, isn’t returned.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Israel presented it as managing abandoned property in wartime, and has argued that refugee claims belong in a peace settlement, alongside those of Jews who lost property in Arab countries.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>The Supreme Court has upheld the law’s use against property in East Jerusalem.</dd></div>
+              <div><dt>Status</dt><dd>In force. Has also been applied in East Jerusalem.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian refugees, Palestinian citizens of Israel, Palestinians in East Jerusalem</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/uploads/oldfiles/Public/files/Discriminatory-Laws-Database/English/04-Absentees-Property-Law-1950.pdf" target="_blank" rel="noopener">Absentees’ Property Law, 1950 (translation)</a></li><li><a href="https://www.adalah.org/en/law/view/538" target="_blank" rel="noopener">Adalah database entry</a></li><li><a href="https://www.nrc.no/globalassets/pdf/reports/the-absentee-property-law-and-its-implementation-in-east-jerusalem.pdf" target="_blank" rel="noopener">Norwegian Refugee Council legal study (2013)</a></li></ul></div>
+              <button type="button" class="copy" data-copy="absentees-property" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law effect" id="land-acquisition" data-tier="effect" data-topic="land" data-who="citizens refugees">
+          <summary>
+            <span class="law-year">1953</span>
+            <span class="law-head"><h4>Land Acquisition Law</h4><span class="law-sum">Retroactively legalised the seizure of Palestinian land, including land belonging to people who had become Israeli citizens.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Land Acquisition (Actions and Compensation) Law</p>
+            
+            <div class="prose"><p>According to Adalah, 1.2 to 1.3 million dunams (roughly 300,000 acres) were expropriated under this law from 349 towns and villages.</p><p>Together with the Absentees’ Property Law, it reshaped ownership. Adalah puts the share of land owned by Arabs at 48% in 1948 and 3 to 3.5% today.</p></div>
+            <dl class="compare"><div><dt>Jewish towns and farms</dt><dd>Received land through state allocation.</dd></div><div><dt>Palestinian villages inside Israel</dt><dd>Lost most of their land, often while living beside it.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The state cited security and development needs, and the law offered compensation. Many owners refused it, on the grounds that accepting would validate the taking.</dd></div>
+              
+              <div><dt>Status</dt><dd>In force. The transfers it validated still stand.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel, Palestinian refugees</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/en/law/view/533" target="_blank" rel="noopener">Adalah database entry</a></li></ul></div>
+              <button type="button" class="copy" data-copy="land-acquisition" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law design" id="israel-lands" data-tier="design" data-topic="land" data-who="citizens">
+          <summary>
+            <span class="law-year">1953–1960</span>
+            <span class="law-head"><h4>National land and the Jewish National Fund</h4><span class="law-sum">Keeps about 93% of land in public hands and gives a body created to acquire land for Jews a formal role in running it.</span></span>
+            <span class="tier">By design</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Basic Law: Israel Lands; Jewish National Fund Law</p>
+            <figure class="statute"><blockquote><p>The ownership of Israel’s Lands, which is the real estate belonging to the State, the Development Authority, or <mark>the Jewish National Fund, shall not be transferred</mark>, whether by means of sale, or in any other manner.</p></blockquote><figcaption>Basic Law: Israel Lands, section 1</figcaption></figure>
+            <div class="prose"><p>Most Israelis lease land instead of owning it, so whoever allocates leases helps decide who lives where. The Jewish National Fund holds about 13% of the country’s land.</p><p>The Fund also nominates just under half of the council that sets policy for public land, including land taken from Palestinians. No body has a matching role on behalf of Arab citizens.</p></div>
+            <dl class="compare"><div><dt>Jewish citizens</dt><dd>Have a dedicated institution with seats on the land council.</dd></div><div><dt>Palestinian citizens</dt><dd>Have no reserved voice, and for decades were barred from leasing Fund land.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The Fund says its land was bought with Jewish donations for a Jewish purpose, so leasing it only to Jews honours the donors.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>In 2005 the attorney general concluded that the state couldn’t market Fund land to Jews only. Under a later arrangement others can lease it, and the Fund is compensated so that its total holdings don’t shrink.</dd></div>
+              <div><dt>Status</dt><dd>In force. Amended in 2009 to allow land swaps between the state and the Fund.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://main.knesset.gov.il/EN/activity/documents/BasicLawsPDF/BasicLawIsraelLands.pdf" target="_blank" rel="noopener">Basic Law: Israel Lands (Knesset translation)</a></li><li><a href="https://www.adalah.org/uploads/oldfiles/Public/files/Discriminatory-Laws-Database/English/05-Jewish-National-Fund-Law-1953.pdf" target="_blank" rel="noopener">Jewish National Fund Law, 1953 (translation)</a></li><li><a href="https://forward.com/news/2854/in-watershed-israel-deems-land-use-rules-of-zioni/" target="_blank" rel="noopener">The Forward on the attorney general’s decision</a></li><li><a href="https://en.wikipedia.org/wiki/Jewish_National_Fund" target="_blank" rel="noopener">Wikipedia: Jewish National Fund</a></li><li><a href="https://www.adalah.org/en/law/view/505" target="_blank" rel="noopener">Adalah on the 2009 amendment</a></li></ul></div>
+              <button type="button" class="copy" data-copy="israel-lands" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law effect" id="unrecognised-villages" data-tier="effect" data-topic="land" data-who="citizens">
+          <summary>
+            <span class="law-year">1965</span>
+            <span class="law-head"><h4>Unrecognised Bedouin villages</h4><span class="law-sum">A planning law that left dozens of existing Bedouin villages off the map, which made the homes in them illegal.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Planning and Building Law</p>
+            
+            <div class="prose"><p>Around 90,000 citizens live in Negev villages the state doesn’t recognise. Without recognition, homes can’t be legally permitted, and the state withholds basic infrastructure.</p><p>At the same time, a 2010 law created a route to legalise individual farmsteads in the Negev. Adalah says these were given to Jewish families and were often built without permits.</p></div>
+            <dl class="compare"><div><dt>Family farmstead built without a permit in the Negev</dt><dd>Can be recognised and serviced under the 2010 law.</dd></div><div><dt>Bedouin village</dt><dd>Unrecognised, unserviced and liable to demolition.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The government calls the villages illegal encampments, disputes the residents’ land claims, and says it offers plots in planned Bedouin towns.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>The Supreme Court sided with the government in November 2025 over an order to dismantle one village.</dd></div>
+              <div><dt>Status</dt><dd>In force. Large demolitions continued in October 2026.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.npr.org/2025/12/19/nx-s1-5640134/the-negevs-arab-villages-brace-for-mass-expulsions" target="_blank" rel="noopener">NPR: the Negev’s Arab villages brace for expulsions (2025)</a></li><li><a href="https://www.al-monitor.com/originals/2026/10/holding-our-ground-israel-demolishes-dozens-bedouin-homes" target="_blank" rel="noopener">Al-Monitor / AFP on demolitions (October 2026)</a></li><li><a href="https://www.adalah.org/en/law/view/500" target="_blank" rel="noopener">Adalah on the 2010 Negev farmsteads law</a></li></ul></div>
+              <button type="button" class="copy" data-copy="unrecognised-villages" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law effect" id="west-bank-state-land" data-tier="effect" data-topic="land" data-who="westbank">
+          <summary>
+            <span class="law-year">1967 onward</span>
+            <span class="law-head"><h4>State land in the West Bank</h4><span class="law-sum">Israel has classed about 40% of Area C as state land. Almost everything it has allocated since 1967 has gone to settlements.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Civil Administration declarations and allocations</p>
+            
+            <div class="prose"><p>Official figures released in 2018, after a freedom of information request by Peace Now, show 674,459 dunams (about 167,000 acres) allocated for settlements and 1,625 dunams for Palestinians. That’s 99.76% against 0.24%.</p><p>Peace Now adds that most of the Palestinian share was tied to setting up settlements or moving Bedouin communities.</p></div>
+            <dl class="compare"><div><dt>Settlements</dt><dd>674,459 dunams allocated.</dd></div><div><dt>Palestinians</dt><dd>At most 1,625 dunams.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The Civil Administration says it considers every application on its merits and receives very few from Palestinians. A former Foreign Ministry legal adviser argued that an occupier may use land that isn’t privately owned.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>In 2024 the International Court of Justice found that Israel’s settlement policy, including its land policies, breaks international law.</dd></div>
+              <div><dt>Status</dt><dd>In force.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in the West Bank</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://peacenow.org/entry.php?id=28423" target="_blank" rel="noopener">Peace Now: land allocation, for Israelis only</a></li><li><a href="https://www.jta.org/?p=1573451" target="_blank" rel="noopener">Jewish Telegraphic Agency, with the official response</a></li><li><a href="https://law.acri.org.il/en/wp-content/uploads/2015/02/Two-Systems-of-Law-English-FINAL.pdf" target="_blank" rel="noopener">Association for Civil Rights in Israel, “One Rule, Two Legal Systems” (2014), pp. 94–95</a></li></ul></div>
+              <button type="button" class="copy" data-copy="west-bank-state-land" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law design" id="jerusalem-property" data-tier="design" data-topic="land" data-who="jerusalem refugees">
+          <summary>
+            <span class="law-year">1970</span>
+            <span class="law-head"><h4>Reclaiming pre-1948 property in Jerusalem</h4><span class="law-sum">Lets Jewish owners recover property lost in East Jerusalem in 1948. Palestinians who lost homes across the line in West Jerusalem can’t do the same.</span></span>
+            <span class="tier">By design</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Legal and Administrative Matters Law</p>
+            
+            <div class="prose"><p>Both communities lost homes when the city was divided in 1948. Under this law, once a pre-1948 owner of property in East Jerusalem that Jordan’s custodian had held proves title, Israel’s Custodian General must release it, with no discretion.</p><p>For Palestinian property on the western side, the Absentees’ Property Law applies instead. Much of it was sold on, and release is a rare exception. Settler organisations have used the 1970 law to seek the eviction of Palestinian families from Sheikh Jarrah.</p></div>
+            <dl class="compare"><div><dt>Jewish claim to a house in Sheikh Jarrah</dt><dd>Released on proof of ownership.</dd></div><div><dt>Palestinian claim to a house in West Jerusalem, a few kilometres away</dt><dd>Barred in most cases by the Absentees’ Property Law.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Defenders say the law simply returned property that Jordan had seized, gives no open-ended right to reclaim, and that Sheikh Jarrah is a private dispute over title and rent.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>Peace Now says the Supreme Court has backed ownership claims based on this law.</dd></div>
+              <div><dt>Status</dt><dd>In force. The basis of eviction cases in Sheikh Jarrah.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in East Jerusalem, Palestinian refugees</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.nrc.no/globalassets/pdf/reports/the-absentee-property-law-and-its-implementation-in-east-jerusalem.pdf" target="_blank" rel="noopener">Norwegian Refugee Council legal study, pp. 35–42</a></li><li><a href="https://peacenow.org.il/en/one-city-two-laws" target="_blank" rel="noopener">Peace Now: One city, two laws</a></li><li><a href="https://www.jns.org/the-sheikh-jarrah-property-dispute-and-the-false-claim-of-israeli-land-discrimination/" target="_blank" rel="noopener">The opposing view, from JNS</a></li></ul></div>
+              <button type="button" class="copy" data-copy="jerusalem-property" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law design" id="west-bank-planning" data-tier="design" data-topic="land" data-who="westbank">
+          <summary>
+            <span class="law-year">1971–1975</span>
+            <span class="law-head"><h4>Planning powers in the West Bank</h4><span class="law-sum">Military orders abolished Palestinian local planning committees, then allowed “special” ones that in practice only settlements can have.</span></span>
+            <span class="tier">By design</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Military orders amending the Jordanian planning law</p>
+            
+            <div class="prose"><p>Under Jordanian law, villages had a say in planning. Military orders ended that and gave the power to a council of Israeli officials. A 1975 amendment allows “special local planning committees”, but not for areas with Palestinian village or city councils.</p><p>In 2014 ACRI found that plans allowed Palestinian construction on about 0.5% of Area C, against 26% for settlements. From 2016 to 2018 the military approved 21 of 1,485 Palestinian permit applications, about 1.4%. Building without a permit can lead to demolition.</p></div>
+            <dl class="compare"><div><dt>Settlement in Area C</dt><dd>Has its own planning committee and can issue building permits.</dd></div><div><dt>Palestinian village beside it</dt><dd>Has no seat on the body that decides, and almost never gets a permit.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The military administration has said that most Palestinian applications seek retroactive approval for existing buildings, which makes refusal more likely.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>A petition to restore Palestinian planning committees was filed in 2011 and was still pending when ACRI reported in 2014.</dd></div>
+              <div><dt>Status</dt><dd>In force. Affects Area C, about 60% of the West Bank.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in the West Bank</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://law.acri.org.il/en/wp-content/uploads/2015/02/Two-Systems-of-Law-English-FINAL.pdf" target="_blank" rel="noopener">Association for Civil Rights in Israel, “One Rule, Two Legal Systems” (2014), pp. 95–100</a></li><li><a href="https://www.middleeasteye.net/news/israeli-press-review-israel-reject-986-percent-palestinian-building-applications" target="_blank" rel="noopener">Middle East Eye, citing Haaretz, on permit figures</a></li><li><a href="https://ochaopt.org/content/most-palestinian-plans-build-area-c-not-approved" target="_blank" rel="noopener">UN OCHA on planning in Area C</a></li></ul></div>
+              <button type="button" class="copy" data-copy="west-bank-planning" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law text" id="foreigners-land" data-tier="text" data-topic="land" data-who="refugees westbank gaza">
+          <summary>
+            <span class="law-year">2011</span>
+            <span class="law-head"><h4>Who counts as “foreign” for land</h4><span class="law-sum">Restricts selling or leasing land to foreigners, but defines any Jew anywhere as not foreign.</span></span>
+            <span class="tier">In the text</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Israel Lands Law (Amendment No. 3)</p>
+            <figure class="statute"><blockquote><p>“Foreign” – … An individual who is not one of the following: (A) An Israeli citizen or Israeli resident; (B) <mark>A person who is entitled to immigrate to Israel under the Law of Return</mark>.</p></blockquote><figcaption>Section 2A(A)</figcaption></figure>
+            <div class="prose"><p>It covers ownership and leases of more than five years.</p><p>The effect is clearest for refugee families. Land their grandparents owned can go freely to a person with no connection to Israel except being Jewish, but not to them.</p></div>
+            <dl class="compare"><div><dt>Jewish resident of Paris who has never visited</dt><dd>Not foreign. No restriction.</dd></div><div><dt>Palestinian refugee whose family owned the plot</dt><dd>Foreign. Restricted.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Many countries restrict foreign ownership of land, and supporters see the exemption as following from the Law of Return.</dd></div>
+              
+              <div><dt>Status</dt><dd>In force.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian refugees, Palestinians in the West Bank, Palestinians in Gaza</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/uploads/oldfiles/Public/files/Discriminatory-Laws-Database/English/13-Israel-Lands-Law-Amendment3-2011.pdf" target="_blank" rel="noopener">Text of Amendment No. 3 (translation)</a></li><li><a href="https://www.adalah.org/en/law/view/493" target="_blank" rel="noopener">Adalah database entry</a></li></ul></div>
+              <button type="button" class="copy" data-copy="foreigners-land" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law design" id="admissions-committees" data-tier="design" data-topic="land" data-who="citizens">
+          <summary>
+            <span class="law-year">2011 / 2023</span>
+            <span class="law-head"><h4>Admissions Committees Law</h4><span class="law-sum">Lets hundreds of small towns on public land screen who may move in, and reject people who don’t fit their “social-cultural fabric”.</span></span>
+            <span class="tier">By design</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Cooperative Societies Ordinance, Amendments 8 and 12</p>
+            <figure class="statute"><blockquote><p>An admissions committee is entitled to refuse to accept a candidate … (4) The candidate is <mark>not suitable for the social life in the community</mark> … (5) The candidate’s <mark>lack of compatibility with the social-cultural fabric</mark> of the community town.</p></blockquote><figcaption>Section 6C(A), 2011 amendment</figcaption></figure>
+            <div class="prose"><p>By law, the committee includes a representative of the Jewish Agency or the World Zionist Organization.</p><p>The 2011 law covered towns of up to 400 households in the Negev and Galilee. The 2023 amendment added other priority areas and towns of up to 700 households, with power to go higher from 2028. Adalah counts 437 localities, 41% of all those in Israel.</p></div>
+            <dl class="compare"><div><dt>Jewish family applying to a hilltop town in the Galilee</dt><dd>Judged on whether they fit in.</dd></div><div><dt>Palestinian family from the next village</dt><dd>Judged by the same test, in a town whose “fabric” is Jewish.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The law explicitly forbids rejecting anyone for race, religion or nationality, and supporters say close-knit communities need compatible neighbours. Critics answer that a vague “fabric” test makes that ban very hard to enforce.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>In 2014 the court rejected petitions 5–4, calling them “not ripe”. Three of the four dissenters would have struck down the two clauses quoted above. The petition against the 2023 expansion has been heard, after the court ordered the state to justify the law. This site found no final ruling.</dd></div>
+              <div><dt>Status</dt><dd>In force. Widened in July 2023. A challenge has been before the Supreme Court since then.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/uploads/oldfiles/Public/files/Discriminatory-Laws-Database/English/12-Admissions-Committees-Law-2011.pdf" target="_blank" rel="noopener">Text of the 2011 law (translation)</a></li><li><a href="https://www.adalah.org/uploads/oldfiles/Public/files/English/Legal_Advocacy/Petitions/2014/SCT-Admissions-Committees-Decision-Eng-Summary-Sept-2014.pdf" target="_blank" rel="noopener">Official summary of the 2014 ruling (translation)</a></li><li><a href="https://www.adalah.org/en/law/view/494" target="_blank" rel="noopener">Adalah database entry, including the 2023 amendment</a></li><li><a href="https://www.adalah.org/en/content/view/11121" target="_blank" rel="noopener">Adalah on the court’s order to the state</a></li></ul></div>
+              <button type="button" class="copy" data-copy="admissions-committees" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law effect" id="kaminitz-law" data-tier="effect" data-topic="land" data-who="citizens jerusalem">
+          <summary>
+            <span class="law-year">2017</span>
+            <span class="law-head"><h4>Kaminitz Law</h4><span class="law-sum">Moved demolition orders and heavy fines for building without a permit from judges to officials, in a system where Arab towns have long struggled to get permits.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Planning and Building Law, Amendment No. 116</p>
+            
+            <div class="prose"><p>Inspectors can issue administrative demolition orders and large fines, with a narrower role for the courts.</p><p>Adalah’s objection was that the state had spent decades failing to approve plans and allocate land for Arab towns, then raised the penalties for building without a permit. Ayelet Shaked, justice minister when it passed, said later that it was aimed mainly at the Arab sector, while noting that Jewish farmers were affected too.</p></div>
+            <dl class="compare"><div><dt>Family in a town with an approved plan and land to build on</dt><dd>Applies for a permit and builds.</dd></div><div><dt>Family in an Arab town with little land zoned for housing</dt><dd>Builds without a permit, and faces an official’s demolition order.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Supporters say illegal building is a national problem, that most Arab towns do have master plans, and that slow court cases had made the old law meaningless.</dd></div>
+              
+              <div><dt>Status</dt><dd>In force. A two-year partial freeze was announced in November 2020. How it’s enforced today isn’t confirmed here.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel, Palestinians in East Jerusalem</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/en/content/view/9068" target="_blank" rel="noopener">Adalah’s objections to the bill</a></li><li><a href="https://www.jpost.com/israel-news/ayelet-shaked-kaminitz-law-meant-for-arabs-612566" target="_blank" rel="noopener">Jerusalem Post: Shaked on who the law was for</a></li><li><a href="https://www.jns.org/opinion/the-kaminitz-laws-uncertain-future-not-enough-ado-about-something/" target="_blank" rel="noopener">JNS: the case for the law</a></li></ul></div>
+              <button type="button" class="copy" data-copy="kaminitz-law" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+      </section>
+      <section class="topic" aria-labelledby="t-vote">
+        <h3 id="t-vote">Voting and representation</h3>
+        <p class="intro">Who votes for the government that rules them, and which candidates may stand.</p>
+        <details class="law text" id="settler-vote" data-tier="text" data-topic="vote" data-who="westbank jerusalem gaza">
+          <summary>
+            <span class="law-year">1970</span>
+            <span class="law-head"><h4>Who votes in the West Bank</h4><span class="law-sum">Israelis normally can’t vote from outside the country. A special amendment lets settlers vote in the West Bank. Their Palestinian neighbours, ruled by the same government, have no vote.</span></span>
+            <span class="tier">In the text</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Knesset Elections Law, Amendment No. 2</p>
+            
+            <div class="prose"><p>The only other exception to the no-voting-abroad rule is for state envoys.</p><p>The government formed after those elections controls the army, which holds final power over land, movement and security in the West Bank. Palestinians in East Jerusalem, as residents and not citizens, can vote in city elections but not national ones.</p></div>
+            <dl class="compare"><div><dt>Settler in Hebron</dt><dd>Votes for the Knesset close to home.</dd></div><div><dt>Palestinian in Hebron</dt><dd>Lives under orders of the army that government controls, with no vote for it.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Israel’s position is that voting follows citizenship, that the territory’s final status is still to be negotiated, and that Palestinians vote for the Palestinian Authority. The Authority last held a parliamentary election in 2006, and its powers are limited by Israeli control.</dd></div>
+              
+              <div><dt>Status</dt><dd>In force.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in the West Bank, Palestinians in East Jerusalem, Palestinians in Gaza</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://law.acri.org.il/en/wp-content/uploads/2015/02/Two-Systems-of-Law-English-FINAL.pdf" target="_blank" rel="noopener">Association for Civil Rights in Israel, “One Rule, Two Legal Systems” (2014), pp. 17–18</a></li></ul></div>
+              <button type="button" class="copy" data-copy="settler-vote" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law design" id="section-7a" data-tier="design" data-topic="vote" data-who="citizens">
+          <summary>
+            <span class="law-year">1985 onward</span>
+            <span class="law-head"><h4>Banning parties and candidates</h4><span class="law-sum">Allows candidates to be barred for rejecting Israel as a “Jewish and democratic state”. Arab parties are challenged under it again and again.</span></span>
+            <span class="tier">By design</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Basic Law: The Knesset, section 7A</p>
+            <figure class="statute"><blockquote><p>A list of candidates shall not participate in elections to the Knesset … should there be explicitly or implicitly in the goals or actions of the list … (1) <mark>Negation of the existence of the State of Israel as a Jewish and democratic state</mark>; (2) Incitement to racism; (3) Support for an armed struggle by an enemy state, or of a terrorist organization, against the State of Israel.</p></blockquote><figcaption>Section 7A(a)</figcaption></figure>
+            <div class="prose"><p>The first ground makes one contested political view risky for a candidate: that Israel should be a state of all its citizens equally, with no special status for Jews.</p><p>On 23 September 2026 the Central Elections Committee, made up mainly of party representatives, voted to ban both Arab-led lists, the Joint List and Ra’am. That would have removed every Arab party from the 27 October election.</p></div>
+            <dl class="compare"><div><dt>Candidate who wants the state to favour Jews</dt><dd>No conflict with ground (1).</dd></div><div><dt>Candidate who wants a state with no ethnic preference</dt><dd>May have to persuade a court they’re allowed to stand.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Democracies may defend themselves against those who would dismantle them. The same section has also been used to ban Jewish extremists, including Meir Kahane’s Kach party.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>This is where the court has pushed back most consistently. On 2 October 2026 it unanimously let both lists run, and together they won 19 seats. But Balad’s leader, Sami Abu Shehadeh, withdrew after the justices signalled that they might uphold the ban on him.</dd></div>
+              <div><dt>Status</dt><dd>In force. Used against every Arab-led list in September 2026, then overturned.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://main.knesset.gov.il/EN/activity/documents/BasicLawsPDF/BasicLawTheKnesset.pdf" target="_blank" rel="noopener">Basic Law: The Knesset (Knesset translation)</a></li><li><a href="https://www.adalah.org/en/content/view/11703" target="_blank" rel="noopener">Adalah on the September 2026 decisions</a></li><li><a href="https://www.timesofisrael.com/supreme-court-unanimously-overturns-election-panels-ban-on-arab-parties/" target="_blank" rel="noopener">Times of Israel on the Supreme Court ruling</a></li><li><a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-910271" target="_blank" rel="noopener">Jerusalem Post on Abu Shehadeh</a></li></ul></div>
+              <button type="button" class="copy" data-copy="section-7a" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law design" id="bedouin-council" data-tier="design" data-topic="vote" data-who="citizens">
+          <summary>
+            <span class="law-year">2009</span>
+            <span class="law-head"><h4>Postponing local elections in Bedouin villages</h4><span class="law-sum">Let the interior minister put off a new regional council’s first election indefinitely. It passed just before ten Bedouin villages were due to vote.</span></span>
+            <span class="tier">By design</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Regional Councils Law (Date of General Elections), Amendment No. 6</p>
+            
+            <div class="prose"><p>Until then, a first election had to be held within four years. The amendment kept a government-appointed council, most of whose members were Jewish, in charge of the Arab villages of Abu Basma.</p><p>About 25,000 people had been eligible to vote.</p></div>
+            <dl class="compare"><div><dt>Established regional councils</dt><dd>Elected by their residents.</dd></div><div><dt>The Bedouin villages of Abu Basma</dt><dd>Run by officials they didn’t choose.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>This site didn’t find a published statement of the government’s reasons.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>In February 2011 the Supreme Court ordered an election by December 2012. In October 2012 the government split the council in two, which delayed the vote again.</dd></div>
+              <div><dt>Status</dt><dd>In force.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/en/law/view/504" target="_blank" rel="noopener">Adalah database entry</a></li></ul></div>
+              <button type="button" class="copy" data-copy="bedouin-council" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law effect" id="threshold" data-tier="effect" data-topic="vote" data-who="citizens">
+          <summary>
+            <span class="law-year">2014</span>
+            <span class="law-head"><h4>The 3.25% election threshold</h4><span class="law-sum">Raised the share of the vote a party needs to enter the Knesset from 2% to 3.25%, which left the Arab parties at risk of elimination.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Amendment raising the qualifying threshold</p>
+            
+            <div class="prose"><p>Four parties with very different politics, including communists, nationalists and Islamists, ran as one list in 2015 to be sure of surviving. After they split before the 2022 election, Balad won 2.9% and got no seats.</p><p>This is one of the weaker cases on this site. The rule is the same for everyone, and it also hurts small Jewish parties.</p></div>
+            <dl class="compare"><div><dt>Large parties</dt><dd>Unaffected.</dd></div><div><dt>Arab parties, whose voters are about a fifth of the population</dt><dd>Must merge or risk wasting their votes.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Higher thresholds make for stabler governments, and 3.25% is lower than Germany’s 5%.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>The Supreme Court rejected a challenge in January 2015.</dd></div>
+              <div><dt>Status</dt><dd>In force.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/en/law/view/571" target="_blank" rel="noopener">Adalah database entry</a></li><li><a href="https://en.wikipedia.org/wiki/Joint_List" target="_blank" rel="noopener">Wikipedia: Joint List</a></li></ul></div>
+              <button type="button" class="copy" data-copy="threshold" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law design" id="mk-expulsion" data-tier="design" data-topic="vote" data-who="citizens">
+          <summary>
+            <span class="law-year">2016</span>
+            <span class="law-head"><h4>Expelling members of the Knesset</h4><span class="law-sum">Lets 90 of the 120 members vote out an elected colleague for incitement to racism or supporting armed struggle, without a criminal conviction.</span></span>
+            <span class="tier">By design</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Basic Law: The Knesset, section 42A(c)</p>
+            <figure class="statute"><blockquote><p>The Knesset is entitled, <mark>by a majority of 90 Members of the Knesset, to decide to terminate the membership</mark> of a Knesset Member if it has determined that what is said in article 7a(a)(2) or (3) regarding a candidate, applies to him.</p></blockquote><figcaption>Section 42A(c)(1)</figcaption></figure>
+            <div class="prose"><p>The idea goes back to a 2013 bill nicknamed after Haneen Zoabi, a Palestinian member of the Knesset.</p><p>In February 2024, 85 members voted to expel Ofer Cassif, a Jewish member of an Arab-led party, for supporting South Africa’s genocide case. In July 2025 a vote to expel Ayman Odeh, who heads the same party, also fell short.</p></div>
+            <dl class="compare"><div><dt>Member from the Jewish majority parties</dt><dd>Hard to imagine 90 votes against them.</dd></div><div><dt>Member from an Arab-led party</dt><dd>Keeps the seat only as long as enough of the majority stays away.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Supporters point to the safeguards: a 75% vote, a request from 70 members including 10 from outside the coalition, and appeal to the Supreme Court.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>In May 2018 the Supreme Court unanimously rejected petitions against the law.</dd></div>
+              <div><dt>Status</dt><dd>In force. Votes in 2024 and 2025 both failed.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://main.knesset.gov.il/EN/activity/documents/BasicLawsPDF/BasicLawTheKnesset.pdf" target="_blank" rel="noopener">Basic Law: The Knesset (Knesset translation)</a></li><li><a href="https://www.adalah.org/en/law/view/599" target="_blank" rel="noopener">Adalah database entry</a></li><li><a href="https://www.timesofisrael.com/bid-to-oust-mk-ofer-cassif-over-backing-for-icj-genocide-case-falls-short-in-knesset/" target="_blank" rel="noopener">Times of Israel on the Cassif vote</a></li><li><a href="https://www.timesofisrael.com/motion-to-expel-odeh-from-knesset-fails-to-pass-amid-heckling-by-coalition-members/" target="_blank" rel="noopener">Times of Israel on the Odeh vote</a></li><li><a href="https://www.adalah.org/en/content/view/9526" target="_blank" rel="noopener">Adalah on the 2018 ruling</a></li></ul></div>
+              <button type="button" class="copy" data-copy="mk-expulsion" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+      </section>
+      <section class="topic" aria-labelledby="t-speech">
+        <h3 id="t-speech">Speech, memory and protest</h3>
+        <p class="intro">What can be said, taught, mourned or demonstrated about.</p>
+        <details class="law design" id="military-order-101" data-tier="design" data-topic="speech" data-who="westbank">
+          <summary>
+            <span class="law-year">1967</span>
+            <span class="law-head"><h4>Protest ban in the West Bank</h4><span class="law-sum">A political gathering of more than ten people needs the army’s permission. Breaking the rule carries up to ten years in prison.</span></span>
+            <span class="tier">By design</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Military Order 101</p>
+            
+            <div class="prose"><p>It covers any gathering on a subject that could be “construed as political”, even in a private home. It also bans publishing political material or displaying political symbols without approval.</p><p>ACRI found no procedure for actually requesting a permit. It also found that Israeli law, which is applied to settlers, defines a demonstration far more narrowly.</p></div>
+            <dl class="compare"><div><dt>Settlers protesting in the West Bank</dt><dd>Treated under Israeli standards, where protest is a protected right.</dd></div><div><dt>Palestinians protesting in the West Bank</dt><dd>Up to ten years in prison for an unlicensed gathering.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The army cites its duty to keep order in occupied territory and says violent demonstrations endanger lives.</dd></div>
+              
+              <div><dt>Status</dt><dd>In force. Human Rights Watch documented its use in 2019, the latest source found.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in the West Bank</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.hrw.org/report/2019/12/17/born-without-civil-rights/israels-use-draconian-military-orders-repress" target="_blank" rel="noopener">Human Rights Watch, “Born Without Civil Rights” (2019)</a></li><li><a href="https://law.acri.org.il/en/wp-content/uploads/2015/02/Two-Systems-of-Law-English-FINAL.pdf" target="_blank" rel="noopener">Association for Civil Rights in Israel, “One Rule, Two Legal Systems” (2014), pp. 84–85</a></li></ul></div>
+              <button type="button" class="copy" data-copy="military-order-101" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law effect" id="holy-sites" data-tier="effect" data-topic="speech" data-who="citizens">
+          <summary>
+            <span class="law-year">1967</span>
+            <span class="law-head"><h4>Recognised holy sites</h4><span class="law-sum">Protects holy places of every faith on paper. According to Adalah, the ministry has recognised 135 of them, all Jewish.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Protection of Holy Sites Law</p>
+            
+            <div class="prose"><p>The law leaves it to officials to designate sites. Adalah reports that no Muslim, Christian or Druze site has been designated.</p><p>Recognition matters because many mosques and cemeteries were left behind in villages emptied in 1948.</p></div>
+            <dl class="compare"><div><dt>Jewish holy sites</dt><dd>135 recognised.</dd></div><div><dt>Muslim, Christian and Druze holy sites</dt><dd>None, according to Adalah.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The law’s general protection covers all faiths, and the state committed to funding the upkeep of Muslim sites.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>A 2004 petition asking for regulations to protect Muslim sites was dismissed, though it led to that funding commitment.</dd></div>
+              <div><dt>Status</dt><dd>In force.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/en/law/view/524" target="_blank" rel="noopener">Adalah database entry</a></li></ul></div>
+              <button type="button" class="copy" data-copy="holy-sites" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law design" id="disengagement-amnesty" data-tier="design" data-topic="speech" data-who="citizens">
+          <summary>
+            <span class="law-year">2010</span>
+            <span class="law-head"><h4>Amnesty for one kind of protester</h4><span class="law-sum">Wiped the records of people charged over protests against Israel’s 2005 withdrawal from Gaza. People charged at other political protests got nothing similar.</span></span>
+            <span class="tier">By design</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Termination of Proceedings and Deletion of Records in the Disengagement Plan Law</p>
+            
+            <div class="prose"><p>It ended proceedings and, on request, deleted records for anyone who hadn’t been sentenced to prison.</p><p>Most of those protesters were supporters of the settlements. The law depends on which cause someone was protesting for, not on what they did.</p></div>
+            <dl class="compare"><div><dt>Blocked a road against the Gaza withdrawal</dt><dd>Record deleted.</dd></div><div><dt>Blocked a road at a Palestinian citizens’ protest</dt><dd>Record stays.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Supporters saw it as a one-off act of reconciliation after a national trauma in which the state uprooted people from their homes.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>The Supreme Court rejected a petition to cancel the law in February 2012.</dd></div>
+              <div><dt>Status</dt><dd>In force.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/en/law/view/503" target="_blank" rel="noopener">Adalah database entry</a></li></ul></div>
+              <button type="button" class="copy" data-copy="disengagement-amnesty" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law design" id="nakba-law" data-tier="design" data-topic="speech" data-who="citizens">
+          <summary>
+            <span class="law-year">2011</span>
+            <span class="law-head"><h4>Nakba Law</h4><span class="law-sum">Lets the finance minister cut funding to institutions that mark Israel’s founding as a day of mourning.</span></span>
+            <span class="tier">By design</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Budget Foundations Law (Amendment No. 40)</p>
+            <figure class="statute"><blockquote><p>If the Minister of Finance sees that an entity has made an expenditure that, in essence, constitutes one of those specified below … he is entitled … to reduce the sums earmarked to be transferred from the state budget to this entity … (4) <mark>Commemorating Independence Day or the day of the establishment of the state as a day of mourning</mark>.</p></blockquote><figcaption>Section 3B(B)</figcaption></figure>
+            <div class="prose"><p>“Nakba”, Arabic for catastrophe, is the Palestinian name for the displacement of more than 700,000 people in 1948. The law doesn’t make commemorating it a crime. It puts a price on it for schools, theatres, councils and other publicly funded bodies.</p><p>Cuts can reach three times what was spent. A separate ground covers rejecting Israel’s existence as a “Jewish and democratic state”.</p></div>
+            <dl class="compare"><div><dt>School that celebrates Independence Day</dt><dd>Keeps its funding.</dd></div><div><dt>School that mourns the Nakba on that day</dt><dd>Can lose up to three times the cost of the event.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Supporters say a state needn’t pay for events that mourn its existence, and that private commemoration stays legal.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>A petition was dismissed in January 2012 as premature, since the law hadn’t yet been used.</dd></div>
+              <div><dt>Status</dt><dd>In force.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/uploads/oldfiles/Public/files/Discriminatory-Laws-Database/English/33-Budget-Foundations-Law-Amendment40-Nakba-Law.pdf" target="_blank" rel="noopener">Text of the amendment (translation)</a></li><li><a href="https://versa.cardozo.yu.edu/node/454" target="_blank" rel="noopener">Supreme Court, HCJ 3429/11 (English)</a></li><li><a href="https://www.adalah.org/en/law/view/496" target="_blank" rel="noopener">Adalah database entry</a></li></ul></div>
+              <button type="button" class="copy" data-copy="nakba-law" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law effect" id="counter-terrorism" data-tier="effect" data-topic="speech" data-who="citizens jerusalem">
+          <summary>
+            <span class="law-year">2016 / 2023</span>
+            <span class="law-head"><h4>Speech offences in the Counter-Terrorism Law</h4><span class="law-sum">Criminalises expressions of “identification” with terrorism and, since 2023, regularly reading or watching the publications of certain groups. Almost everyone investigated has been Palestinian.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Counter-Terrorism Law, section 24 and Amendment No. 9</p>
+            
+            <div class="prose"><p>The 2023 amendment punishes “systematic and continuous consumption” of publications of Hamas or ISIS with up to a year in prison, even if nothing is shared.</p><p>Police data obtained by Adalah listed 1,052 suspects in speech cases after 7 October 2023: 948 Palestinians, 40 Jewish Israelis and 64 of unknown background. At least 645 people were arrested by April 2025.</p></div>
+            <dl class="compare"><div><dt>Suspects who are Jewish Israelis</dt><dd>40 of 1,052, or 4%.</dd></div><div><dt>Suspects who are Palestinian</dt><dd>948 of 1,052, or 90%.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The government says online incitement feeds real attacks, and that the law applies to anyone who praises terrorism.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>UN experts told Israel in May 2025 that the consumption offence appeared to be a way of restricting freedom of opinion.</dd></div>
+              <div><dt>Status</dt><dd>In force. A November 2023 amendment added an offence of consuming terrorist media.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel, Palestinians in East Jerusalem</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/en/law/view/598" target="_blank" rel="noopener">Adalah database entry</a></li><li><a href="https://www.adalah.org/uploads/uploads/Discriminatory%20Laws%20Report%2024.11.25%20Final.pdf" target="_blank" rel="noopener">Adalah, “Post-7 October: A New Wave of Anti-Palestinian Israeli Laws” (2025)</a></li></ul></div>
+              <button type="button" class="copy" data-copy="counter-terrorism" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law design" id="teacher-dismissal" data-tier="design" data-topic="speech" data-who="citizens jerusalem">
+          <summary>
+            <span class="law-year">2024</span>
+            <span class="law-head"><h4>Firing teachers and defunding schools</h4><span class="law-sum">Lets an education official dismiss a teacher and cancel their licence for “identification” with terrorism, without a conviction. Incitement to racism isn’t covered.</span></span>
+            <span class="tier">By design</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Prohibition on Employment of Teaching Personnel and Withholding Budget … due to Identification with an Act of Terrorism or with a Terrorist Organization</p>
+            
+            <div class="prose"><p>The official acts on information from the police or the Shin Bet security service. The minister can also withhold funding from a whole school.</p><p>The choice of offences is what makes this more than neutral. A teacher who praises a Palestinian attacker is covered. A teacher who incites racism against Arabs isn’t, under this law.</p></div>
+            <dl class="compare"><div><dt>Teacher accused of incitement to racism</dt><dd>Outside this law.</dd></div><div><dt>Teacher accused of identifying with terrorism</dt><dd>Can be dismissed administratively, and the school defunded.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Sponsors say children shouldn’t be taught by people who endorse murder, and that waiting for a conviction takes too long.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>Arab community bodies petitioned the Supreme Court in December 2024.</dd></div>
+              <div><dt>Status</dt><dd>In force. A challenge was pending as of November 2025.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel, Palestinians in East Jerusalem</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/uploads/uploads/Discriminatory%20Laws%20Report%2024.11.25%20Final.pdf" target="_blank" rel="noopener">Adalah, “Post-7 October: A New Wave of Anti-Palestinian Israeli Laws” (2025)</a></li></ul></div>
+              <button type="button" class="copy" data-copy="teacher-dismissal" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+      </section>
+      <section class="topic" aria-labelledby="t-justice">
+        <h3 id="t-justice">Courts, detention and punishment</h3>
+        <p class="intro">Which court tries you, how long you can be held, and what sentence you face.</p>
+        <details class="law effect" id="home-demolition" data-tier="effect" data-topic="justice" data-who="westbank jerusalem">
+          <summary>
+            <span class="law-year">1945</span>
+            <span class="law-head"><h4>Punitive home demolition</h4><span class="law-sum">Lets a military commander destroy the family home of an attacker. As of a 2017 ruling on the question, it had never been used against a Jewish attacker.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Defence (Emergency) Regulations, Regulation 119</p>
+            
+            <div class="prose"><p>The people who lose their home are the attacker’s relatives, who needn’t be accused of anything. Often the attacker is already dead or in prison.</p><p>The state has told the court that demolition deters Palestinians and isn’t needed for Jews, because there’s less Jewish terrorism and Jewish society condemns it.</p></div>
+            <dl class="compare"><div><dt>Family of a Palestinian attacker</dt><dd>Can have its home blown up, bulldozed or sealed.</dd></div><div><dt>Families of the Jewish men who murdered Mohammed Abu Khdeir, 16, in 2014</dt><dd>Homes left standing.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The state says this is deterrence and not punishment, and that it may prevent attacks by people who would risk their own lives but not their families’ homes.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>In HCJ 8091/14 the court upheld the practice, and one justice called the discrimination claim “unfounded”. In July 2017 it rejected the Abu Khdeir family’s petition because of delay, but said that in principle the state may not reserve the measure for Palestinians.</dd></div>
+              <div><dt>Status</dt><dd>In force. A regulation inherited from British rule.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in the West Bank, Palestinians in East Jerusalem</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://versa.cardozo.yu.edu/sites/default/files/upload/opinions/HaMoked%2C%20Center%20for%20the%20Defense%20of%20the%20Individual%20v.%20Minister%20of%20Defense.pdf" target="_blank" rel="noopener">Supreme Court, HaMoked v. Minister of Defense (full judgment in English)</a></li><li><a href="https://www.lawfaremedia.org/article/new-developments-israeli-counterterrorism-law-discrimination-home-demolitions-civil-lawsuits-and" target="_blank" rel="noopener">Lawfare on the 2017 ruling</a></li></ul></div>
+              <button type="button" class="copy" data-copy="home-demolition" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law text" id="emergency-regulations" data-tier="text" data-topic="justice" data-who="westbank">
+          <summary>
+            <span class="law-year">1967</span>
+            <span class="law-head"><h4>Two legal systems in one territory</h4><span class="law-sum">Applies Israeli civilian law to settlers personally, wherever they are in the West Bank. Palestinians in the same place live under military law.</span></span>
+            <span class="tier">In the text</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Emergency Regulations (Judea and Samaria – Adjudication of Offenses and Legal Assistance)</p>
+            
+            <div class="prose"><p>The regulations cover Israeli citizens in the West Bank and, under regulation 6B, Jews entitled to immigrate under the Law of Return who live there without being citizens. They bring with them 17 further laws, on tax, national insurance, health and more.</p><p>So the court that tries you depends on who you are, not on what you did or where. Many of the other differences in this section follow from that.</p></div>
+            <dl class="compare"><div><dt>Settler who assaults someone in Hebron</dt><dd>A civilian judge and Israeli criminal law.</dd></div><div><dt>Palestinian who does the same</dt><dd>A military judge and military orders.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Israel says it can’t apply its law to the whole territory without annexing it, that the law of occupation provides for military courts, and that its citizens shouldn’t lose their rights by crossing a line. The International Court of Justice said in 2024 that the settlements themselves are illegal.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>In June 2022 the renewal was voted down, which helped bring down the government. The dissolution of the Knesset extended the regulations automatically, and they were renewed in January 2023.</dd></div>
+              <div><dt>Status</dt><dd>Temporary, renewed. Renewed for five years in January 2023, until 15 February 2028.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in the West Bank</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://law.acri.org.il/en/wp-content/uploads/2015/02/Two-Systems-of-Law-English-FINAL.pdf" target="_blank" rel="noopener">Association for Civil Rights in Israel, “One Rule, Two Legal Systems” (2014), pp. 15–18</a></li><li><a href="https://www.middleeastmonitor.com/20230125-israel-passes-emergency-regulations-bill-for-west-bank-settlers/" target="_blank" rel="noopener">Middle East Monitor / Anadolu on the 2023 renewal</a></li><li><a href="https://verfassungsblog.de/wp-content/uploads/publishgoods-pdf/66069/hanging-by-a-thread.pdf" target="_blank" rel="noopener">Verfassungsblog on the 2022 crisis (PDF)</a></li></ul></div>
+              <button type="button" class="copy" data-copy="emergency-regulations" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law design" id="military-detention" data-tier="design" data-topic="justice" data-who="westbank">
+          <summary>
+            <span class="law-year">1970 / 2009</span>
+            <span class="law-head"><h4>Arrest and trial under military orders</h4><span class="law-sum">Allows longer detention before seeing a judge or a lawyer, and often heavier maximum sentences, than the Israeli law that covers settlers.</span></span>
+            <span class="tier">By design</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Order Concerning Security Provisions (Military Order 1651)</p>
+            
+            <div class="prose"><p>For ordinary offences, a Palestinian can be held 48 hours before seeing a judge, or 96 in exceptional cases. Under Israeli law it’s 24, or 48. In security cases access to a lawyer can be denied for up to 60 days, compared with 21.</p><p>ACRI also found higher maximum penalties: for manslaughter, life instead of 20 years. For arrest and interrogation, though not for trial, military law treated 16-year-olds as adults.</p></div>
+            <dl class="compare"><div><dt>Settler arrested for an ordinary offence</dt><dd>Judge within 24 hours, or 48 in exceptional cases.</dd></div><div><dt>Palestinian arrested for the same offence</dt><dd>Judge within 48 hours, or 96 in exceptional cases.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The army notes that it has narrowed the gap by shortening detention periods and raising the age of adulthood for trials to 18, and says security conditions justify what remains.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>Some of those changes came while petitions were before the Supreme Court, which in April 2014 told the state to reconsider several remaining gaps.</dd></div>
+              <div><dt>Status</dt><dd>In force. The time limits are from ACRI’s 2014 comparison, and some may have changed.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in the West Bank</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://law.acri.org.il/en/wp-content/uploads/2015/02/Two-Systems-of-Law-English-FINAL.pdf" target="_blank" rel="noopener">Association for Civil Rights in Israel, “One Rule, Two Legal Systems” (2014), pp. 46–68</a></li><li><a href="https://www.btselem.org/military_courts" target="_blank" rel="noopener">B’Tselem: military courts</a></li></ul></div>
+              <button type="button" class="copy" data-copy="military-detention" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law effect" id="administrative-detention" data-tier="effect" data-topic="justice" data-who="westbank jerusalem citizens">
+          <summary>
+            <span class="law-year">1979 / 2009</span>
+            <span class="law-head"><h4>Administrative detention</h4><span class="law-sum">Imprisonment without charge or trial, on secret evidence, for renewable periods of up to six months. Almost all detainees are Palestinian.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Emergency Powers (Detention) Law; Military Order 1651</p>
+            
+            <div class="prose"><p>Detainees usually don’t see the evidence against them. Orders can be renewed again and again, so release dates are unknown.</p><p>For two years the difference was official policy. In November 2024 the defence minister, Israel Katz, stopped using it against settlers, while it continued for thousands of Palestinians.</p></div>
+            <dl class="compare"><div><dt>Settler suspected of violence, from November 2024</dt><dd>Exempt by ministerial decision.</dd></div><div><dt>Palestinian suspected of a threat, same period</dt><dd>Could be held for months or years with no charge.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Israel says it’s a preventive tool for cases where revealing evidence would expose sources, that judges review the orders, and that the law of occupation permits internment.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>On 11 December 2026 the new defence minister, Avigdor Liberman, said he would restore it for Jewish extremists. Early reports were unclear on whether that had formally taken effect.</dd></div>
+              <div><dt>Status</dt><dd>In force. 2,987 people held in December 2026, according to HaMoked.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in the West Bank, Palestinians in East Jerusalem, Palestinian citizens of Israel</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://hamoked.org/prisoners-charts.php" target="_blank" rel="noopener">HaMoked’s monthly figures</a></li><li><a href="https://gulfnews.com/world/mena/israel-says-to-end-administrative-detention-for-west-bank-settlers-1.1732282200840" target="_blank" rel="noopener">Gulf News / AFP on the 2024 policy</a></li><li><a href="https://vinnews.com/2026/12/11/liberman-to-reinstate-administrative-detention-for-jewish-extremists-over-settler-violence/" target="_blank" rel="noopener">VINnews on the December 2026 announcement</a></li></ul></div>
+              <button type="button" class="copy" data-copy="administrative-detention" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law effect" id="unlawful-combatants" data-tier="effect" data-topic="justice" data-who="gaza">
+          <summary>
+            <span class="law-year">2002 / 2023</span>
+            <span class="law-head"><h4>Unlawful Combatants Law</h4><span class="law-sum">Allows detention without charge, renewable indefinitely, with delayed access to a judge and a lawyer. It has been used on thousands of people from Gaza.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Incarceration of Unlawful Combatants Law</p>
+            
+            <div class="prose"><p>Wartime amendments from December 2023 initially let the army hold someone for 45 days without an order and 75 before seeing a judge, and deny a lawyer for up to 180 days with court approval.</p><p>The limits have since been tightened. From 1 July 2026 a permanent order must be signed within 18 days, or 10 for a minor. HaMoked counted 1,458 people held in prisons under the law in December 2026, which doesn’t include people from Gaza held by the army.</p></div>
+            <dl class="compare"><div><dt>Criminal suspect in Israel</dt><dd>Judge within a day or two, then charged or released.</dd></div><div><dt>Detainee from Gaza</dt><dd>Can be held without charge for renewable periods on secret evidence.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Israel says the law covers fighters who don’t qualify as prisoners of war, and that the scale of the 7 October attack and the war required more time for processing.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>The original law was upheld in 2008. Rights groups challenged the wartime amendments in February 2024, and the court hadn’t ruled by November 2025, according to Adalah.</dd></div>
+              <div><dt>Status</dt><dd>In force. Wartime powers were extended to 30 November 2026. Their status after that isn’t confirmed here.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in Gaza</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/uploads/uploads/Discriminatory%20Laws%20Report%2024.11.25%20Final.pdf" target="_blank" rel="noopener">Adalah, “Post-7 October: A New Wave of Anti-Palestinian Israeli Laws” (2025)</a></li><li><a href="https://www.yahoo.com/news/politics/articles/government-extends-emergency-reservist-call-080633710.html" target="_blank" rel="noopener">Jerusalem Post via Yahoo on the September 2026 extension</a></li><li><a href="https://hamoked.org/prisoners-charts.php" target="_blank" rel="noopener">HaMoked’s monthly figures</a></li></ul></div>
+              <button type="button" class="copy" data-copy="unlawful-combatants" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law effect" id="security-suspects" data-tier="effect" data-topic="justice" data-who="citizens jerusalem">
+          <summary>
+            <span class="law-year">2006 onward</span>
+            <span class="law-head"><h4>Fewer rights for “security” suspects</h4><span class="law-sum">Inside Israel, someone suspected of a “security” offence can be held longer before seeing a judge or a lawyer than other suspects.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Criminal Procedure Law (Detainee Suspected of Security Offence)</p>
+            
+            <div class="prose"><p>A judge can be delayed for 96 hours instead of 48, and a lawyer for 21 days instead of 48 hours. Detention without an indictment can last 35 days instead of 30, and some hearings can go ahead without the suspect.</p><p>The law doesn’t mention ethnicity. Adalah says it’s used almost exclusively against Palestinians.</p></div>
+            <dl class="compare"><div><dt>Suspect in an ordinary murder</dt><dd>Lawyer within 48 hours at most.</dd></div><div><dt>Suspect in a “security” offence</dt><dd>Lawyer can be denied for up to 21 days.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The state says security interrogations can be a race to stop an imminent attack.</dd></div>
+              
+              <div><dt>Status</dt><dd>In force. Adalah lists it as active. The extension it documents dates from 2015.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel, Palestinians in East Jerusalem</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/en/law/view/596" target="_blank" rel="noopener">Adalah database entry</a></li></ul></div>
+              <button type="button" class="copy" data-copy="security-suspects" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law text" id="civil-wrongs" data-tier="text" data-topic="justice" data-who="gaza westbank">
+          <summary>
+            <span class="law-year">2012</span>
+            <span class="law-head"><h4>No compensation for residents of “enemy territory”</h4><span class="law-sum">Shields the state from lawsuits by people who live in a place the government has declared enemy territory. Citizens and residents of Israel are excepted.</span></span>
+            <span class="tier">In the text</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Civil Wrongs (Liability of the State) Law, Amendment No. 8</p>
+            <figure class="statute"><blockquote><p>“persons who are <mark>not citizens or residents of Israel</mark>, and are residents of a territory outside Israel that has been declared an ‘enemy territory’ in a governmental decree.”</p></blockquote><figcaption>As quoted by Adalah</figcaption></figure>
+            <div class="prose"><p>Adalah says this applies to Gaza and ended claims that were already before the courts.</p><p>The amendment also widened the definition of an “act of war”, for which the state isn’t liable, and lets courts dismiss a case on that ground before hearing evidence. That affects West Bank Palestinians too.</p></div>
+            <dl class="compare"><div><dt>Israeli injured by the army’s negligence</dt><dd>Can sue the state.</dd></div><div><dt>Gazan injured by the army’s negligence</dt><dd>Shut out because of where they live.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The state’s argument is that each side should bear its own losses in an armed conflict.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>The Supreme Court had struck down an earlier, broader immunity in December 2006. Adalah says the 2012 amendment contradicts that ruling.</dd></div>
+              <div><dt>Status</dt><dd>In force. Backdated to September 2005.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in Gaza, Palestinians in the West Bank</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/en/law/view/487" target="_blank" rel="noopener">Adalah database entry</a></li></ul></div>
+              <button type="button" class="copy" data-copy="civil-wrongs" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law effect" id="withheld-bodies" data-tier="effect" data-topic="justice" data-who="westbank gaza jerusalem citizens">
+          <summary>
+            <span class="law-year">2017–2018</span>
+            <span class="law-head"><h4>Holding back the dead</h4><span class="law-sum">Lets the state keep the bodies of Palestinians it has killed or who died in custody, in some cases as bargaining chips for hostages.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Security Cabinet decisions; Counter-Terrorism Law, Amendment No. 3</p>
+            
+            <div class="prose"><p>A Security Cabinet decision in 2017 allowed some bodies to be held for use in negotiations. A separate 2018 amendment lets the police hold back a body for up to ten days at a time and set conditions for the funeral, such as who may attend.</p><p>Since 2024 the policy has also been applied to Palestinian citizens of Israel. One family, whose relative was shot by police while working, waited almost eight months before the state conceded it had no basis to keep his body.</p></div>
+            <dl class="compare"><div><dt>Family of a Jewish attacker</dt><dd>The 2017 bargaining decision was written for Palestinian bodies, so it doesn’t reach them.</dd></div><div><dt>Family of a Palestinian attacker</dt><dd>May wait years for a funeral.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The state said the bodies gave it leverage to bring home Israelis held in Gaza, and that funerals of attackers can become rallies.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>In July 2017 the Supreme Court ruled that the police had no authority to hold the bodies of citizens, and the Knesset responded with the 2018 amendment. In January 2025 the court upheld applying the policy to citizens. A new petition in April 2026 argued that the reason had gone once the Gaza agreement was concluded.</dd></div>
+              <div><dt>Status</dt><dd>In force. 807 bodies held in November 2026, according to the rights group JLAC.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in the West Bank, Palestinians in Gaza, Palestinians in East Jerusalem, Palestinian citizens of Israel</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/en/content/view/11584" target="_blank" rel="noopener">Adalah’s April 2026 petition</a></li><li><a href="https://www.adalah.org/en/content/view/11638" target="_blank" rel="noopener">Adalah on the May 2026 court order</a></li><li><a href="https://www.al-monitor.com/originals/2026/11/between-hope-and-grief-palestinian-families-wait-sons-bodies" target="_blank" rel="noopener">Al-Monitor / AFP (November 2026)</a></li><li><a href="https://www.adalah.org/en/law/view/612" target="_blank" rel="noopener">Adalah on the 2018 amendment</a></li></ul></div>
+              <button type="button" class="copy" data-copy="withheld-bodies" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law effect" id="security-prisoners" data-tier="effect" data-topic="justice" data-who="citizens jerusalem westbank gaza">
+          <summary>
+            <span class="law-year">2018–2024</span>
+            <span class="law-head"><h4>Separate rules for “security prisoners”</h4><span class="law-sum">Shuts prisoners classed as “security” out of early release and furlough, and puts them first in line for overcrowded cells.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Prisons Ordinance, Amendments 64, 66 and 67</p>
+            
+            <div class="prose"><p>When the Supreme Court ordered more living space for prisoners in 2017, the Knesset expanded early release to free up room, and excluded security prisoners. That exclusion became permanent in November 2024.</p><p>An October 2023 amendment allows prisoners to be held on floor mattresses, starting with security prisoners and detainees. By June 2025, 94% of them were held below the court’s minimum space, compared with 36% of other prisoners.</p></div>
+            <dl class="compare"><div><dt>“Criminal” prisoner</dt><dd>Can qualify for early release. 36% held below the minimum space.</dd></div><div><dt>“Security” prisoner, almost always Palestinian</dt><dd>Excluded whatever the offence. 94% held below the minimum space.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The state says a wartime surge in arrests left no alternative, and lawmakers argue that security prisoners are too dangerous to release early.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>The Supreme Court rejected a petition against the overcrowding law in October 2023, citing restraint in wartime.</dd></div>
+              <div><dt>Status</dt><dd>In force. The new government extended the prison emergency in December 2026, into early 2027.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel, Palestinians in East Jerusalem, Palestinians in the West Bank, Palestinians in Gaza</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/uploads/uploads/Discriminatory%20Laws%20Report%2024.11.25%20Final.pdf" target="_blank" rel="noopener">Adalah, “Post-7 October: A New Wave of Anti-Palestinian Israeli Laws” (2025)</a></li><li><a href="https://www.newsbeep.com/848149/" target="_blank" rel="noopener">News Beep on the December 2026 extension</a></li></ul></div>
+              <button type="button" class="copy" data-copy="security-prisoners" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law effect" id="child-prisoners" data-tier="effect" data-topic="justice" data-who="citizens jerusalem">
+          <summary>
+            <span class="law-year">2024</span>
+            <span class="law-head"><h4>Prison for 12-year-olds</h4><span class="law-sum">Lets courts imprison children from the age of 12 for murder or attempted murder, but only if it’s classed as terrorism.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Youth Law, Amendment No. 25</p>
+            
+            <div class="prose"><p>Before this, children under 14 could only be placed in secure facilities or given lighter penalties.</p><p>For a 12-year-old who kills for any other reason, that’s still the rule. UN experts said the law’s design and use specifically target Palestinian children.</p></div>
+            <dl class="compare"><div><dt>Child of 12 convicted of an ordinary murder</dt><dd>Secure youth facility.</dd></div><div><dt>Child of 12 convicted of a terrorist murder</dt><dd>Can be sentenced to prison.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The bill’s explanatory notes say “there is no justification for distinguishing between adults and minors” in terrorism cases.</dd></div>
+              
+              <div><dt>Status</dt><dd>Temporary. Five-year order from November 2024.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel, Palestinians in East Jerusalem</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/uploads/uploads/Discriminatory%20Laws%20Report%2024.11.25%20Final.pdf" target="_blank" rel="noopener">Adalah, “Post-7 October: A New Wave of Anti-Palestinian Israeli Laws” (2025)</a></li></ul></div>
+              <button type="button" class="copy" data-copy="child-prisoners" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law text" id="death-penalty" data-tier="text" data-topic="justice" data-who="westbank citizens jerusalem">
+          <summary>
+            <span class="law-year">2026</span>
+            <span class="law-head"><h4>Death Penalty for Terrorists Law</h4><span class="law-sum">Makes death the default sentence in West Bank military courts for killings classed as terrorism. Israeli citizens and residents are excluded.</span></span>
+            <span class="tier">In the text</span>
+          </summary>
+          <div class="law-body">
+            
+            
+            <div class="prose"><p>In the military courts, judges must impose death unless they record special reasons for a life sentence. Under the bill sent to the final vote, a simple majority of judges is enough even if the prosecution didn’t ask for death, the military commander can’t commute the sentence, and it must be carried out by hanging within 90 days of the final verdict.</p><p>In civilian courts the death penalty is available only if the killing was meant to negate the existence of the State of Israel. A Jewish extremist who murders Palestinians for nationalist reasons is unlikely ever to meet that test.</p></div>
+            <dl class="compare"><div><dt>Settler who murders a Palestinian in a terror attack</dt><dd>Excluded from the military track, and tried in a civilian court.</dd></div><div><dt>Palestinian from the West Bank who murders an Israeli in a terror attack</dt><dd>Death by default.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Supporters say it will deter attacks. The bill’s sponsor, Limor Son Har-Melech, rejected comparisons between the two, saying “there is no such thing as a Jewish terrorist”.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>Passed 62–48 on 30 March 2026 and applied to the West Bank by military order on 17 May. In early December the Supreme Court declined to freeze it immediately while petitions are pending. The UN’s committee on racial discrimination said it applies “de facto” only to Palestinians.</dd></div>
+              <div><dt>Status</dt><dd>In force. First indictment 30 November 2026. Supreme Court hearing set for 17 January 2027.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in the West Bank, Palestinian citizens of Israel, Palestinians in East Jerusalem</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/uploads/uploads/Briefing_Paper_Death_Penalty_Bill_26_March_2026.pdf" target="_blank" rel="noopener">Position paper by four Israeli rights groups on the final bill (March 2026)</a></li><li><a href="https://www.jpost.com/israel-news/article-916856" target="_blank" rel="noopener">Jerusalem Post on the December 2026 decision</a></li><li><a href="https://en.wikipedia.org/wiki/Death_Penalty_for_Terrorists_Law" target="_blank" rel="noopener">Wikipedia: Death Penalty for Terrorists Law</a></li></ul></div>
+              <button type="button" class="copy" data-copy="death-penalty" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+      </section>
+      <section class="topic" aria-labelledby="t-economy">
+        <h3 id="t-economy">Work, school, welfare and movement</h3>
+        <p class="intro">Benefits, jobs, services and access to places.</p>
+        <details class="law effect" id="water-order" data-tier="effect" data-topic="economy" data-who="westbank">
+          <summary>
+            <span class="law-year">1967</span>
+            <span class="law-head"><h4>Military control of water</h4><span class="law-sum">Requires an army permit for any new water installation in the West Bank. Amnesty says the permits are nearly impossible for Palestinians to get.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Military Order 158</p>
+            
+            <div class="prose"><p>The order dates from November 1967. It affects wells, pumps and even rainwater tanks, and structures built without a permit can be confiscated or destroyed.</p><p>Amnesty, citing UN figures, reported that some herding communities were living on as little as 20 litres per person per day.</p></div>
+            <dl class="compare"><div><dt>Settlement</dt><dd>Faces none of these restrictions or shortages, according to Amnesty.</dd></div><div><dt>Palestinian village a few hundred metres away</dt><dd>May need a military permit to collect rain.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Israel says it supplies more water than the 1995 interim agreement requires, and that unregulated drilling would damage a shared aquifer.</dd></div>
+              
+              <div><dt>Status</dt><dd>In force. As described by Amnesty in 2017.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in the West Bank</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.amnesty.org/en/latest/campaigns/2017/11/the-occupation-of-water/" target="_blank" rel="noopener">Amnesty International: The occupation of water</a></li><li><a href="https://www.nrc.no/globalassets/pdf/reports/construction-and-rehabilitation-of-water-sources-in-area-c.pdf" target="_blank" rel="noopener">Norwegian Refugee Council legal memo on water structures in Area C (PDF)</a></li></ul></div>
+              <button type="button" class="copy" data-copy="water-order" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law effect" id="soldier-benefits" data-tier="effect" data-topic="economy" data-who="citizens">
+          <summary>
+            <span class="law-year">1994–2024</span>
+            <span class="law-head"><h4>Benefits tied to military service</h4><span class="law-sum">Pays tuition and gives other advantages to people who served in the army. Most Palestinian citizens are exempt from the draft.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Absorption of Discharged Soldiers Law and related laws</p>
+            
+            <div class="prose"><p>A 2022 amendment covered most of eligible veterans’ tuition. According to Adalah the state now pays all of it, usually for three years, and gives them priority for student housing.</p><p>Rewarding service isn’t discriminatory in itself. The argument is about scale and substitution: when help with education and housing runs through military service and not need, citizens whom the state doesn’t call up are left behind.</p></div>
+            <dl class="compare"><div><dt>Jewish citizen after army service</dt><dd>Tuition paid, with priority for a dorm room.</dd></div><div><dt>Palestinian citizen, not called up</dt><dd>Pays, whatever their income.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Veterans give up years of their lives and take real risks, and Arab citizens may volunteer. Ultra-Orthodox Jews who don’t serve miss out too.</dd></div>
+              
+              <div><dt>Status</dt><dd>In force. Expanded in 2010, 2022, 2023 and 2024.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/en/law/view/610" target="_blank" rel="noopener">Adalah database entry</a></li><li><a href="https://www.adalah.org/uploads/uploads/Discriminatory%20Laws%20Report%2024.11.25%20Final.pdf" target="_blank" rel="noopener">Adalah, “Post-7 October: A New Wave of Anti-Palestinian Israeli Laws” (2025)</a></li></ul></div>
+              <button type="button" class="copy" data-copy="soldier-benefits" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law text" id="closed-settlements" data-tier="text" data-topic="economy" data-who="westbank">
+          <summary>
+            <span class="law-year">1997</span>
+            <span class="law-head"><h4>Settlements closed to Palestinians</h4><span class="law-sum">A military order bars West Bank Palestinians from settlement land unless they have a permit. It exempts Israelis, any Jew and tourists.</span></span>
+            <span class="tier">In the text</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Closed military zone declaration</p>
+            <figure class="statute"><blockquote><p>the orders of this proclamation <mark>do not apply to Israelis</mark></p></blockquote><figcaption>As quoted by ACRI</figcaption></figure>
+            <div class="prose"><p>The order defines “Israeli” to include citizens, residents and people “entitled under the Law of Return”. It also exempts anyone who isn’t a resident of the territory and holds a valid entry permit to Israel.</p><p>In practice the group shut out is the local population.</p></div>
+            <dl class="compare"><div><dt>Tourist with an entry visa</dt><dd>May enter a settlement freely.</dd></div><div><dt>Palestinian from the village next to it</dt><dd>Needs a special military permit.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The army says the closures protect settlers from attack.</dd></div>
+              
+              <div><dt>Status</dt><dd>In force. As described by ACRI in 2014.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in the West Bank</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://law.acri.org.il/en/wp-content/uploads/2015/02/Two-Systems-of-Law-English-FINAL.pdf" target="_blank" rel="noopener">Association for Civil Rights in Israel, “One Rule, Two Legal Systems” (2014), pp. 107–108 and 125</a></li></ul></div>
+              <button type="button" class="copy" data-copy="closed-settlements" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law text" id="seam-zone" data-tier="text" data-topic="economy" data-who="westbank">
+          <summary>
+            <span class="law-year">2003</span>
+            <span class="law-head"><h4>Permits to reach your own land</h4><span class="law-sum">The land between the separation barrier and the 1949 line is closed. Israelis and tourists have a general permit to enter. Palestinians need a personal one, even to farm their own fields.</span></span>
+            <span class="tier">In the text</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Closure of the Seam Zone; General Permit for Entering the Seam Zone</p>
+            
+            <div class="prose"><p>Farmers must prove a connection to the land, then cross at the gate named on their permit. The UN counted about 62 farm gates in early 2026, most of them closed all year.</p><p>More than 14,000 Palestinians live in the cut-off areas and must go through checkpoints for basic services. A UN study in 2007 found that only about 18% of those who used to farm the land had received permits.</p></div>
+            <dl class="compare"><div><dt>Israeli or tourist</dt><dd>Covered by a general permit. Comes and goes freely.</dd></div><div><dt>Palestinian who owns an olive grove there</dt><dd>Applies for a permit that names a gate and an expiry date.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Israel built the barrier during the Second Intifada to stop attacks, and says the permits balance security with access.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>Israel’s High Court approved the permit system in April 2011, with some changes. In 2004 the International Court of Justice said the barrier inside the West Bank, and the permit system that goes with it, broke international law.</dd></div>
+              <div><dt>Status</dt><dd>In force. Tightened since October 2023.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in the West Bank</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://law.acri.org.il/en/wp-content/uploads/2015/02/Two-Systems-of-Law-English-FINAL.pdf" target="_blank" rel="noopener">Association for Civil Rights in Israel, “One Rule, Two Legal Systems” (2014), pp. 109–114</a></li><li><a href="https://www.ochaopt.org/content/movement-and-access-west-bank-april-2026" target="_blank" rel="noopener">UN OCHA: movement and access, April 2026</a></li><li><a href="https://www.ochaopt.org/content/increased-restrictions-access-agricultural-land-behind-barrier" target="_blank" rel="noopener">UN OCHA on farmland behind the barrier (2017)</a></li></ul></div>
+              <button type="button" class="copy" data-copy="seam-zone" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law effect" id="priority-areas" data-tier="effect" data-topic="economy" data-who="citizens">
+          <summary>
+            <span class="law-year">2009</span>
+            <span class="law-head"><h4>National priority areas</h4><span class="law-sum">Gives the government broad discretion to choose which towns get extra funding, after a court struck down a list that had favoured Jewish towns.</span></span>
+            <span class="tier">In practice</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Economic Efficiency Law</p>
+            
+            <div class="prose"><p>The earlier map, from 1998, gave top status in education to 553 Jewish towns and four small Arab villages.</p><p>Adalah’s objection is that the new law lets the government hand out large sums without fixed criteria. Discretion like that is how the first map came about.</p></div>
+            <dl class="compare"><div><dt>Jewish towns on the 1998 list</dt><dd>553</dd></div><div><dt>Arab villages on the 1998 list</dt><dd>4</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Governments everywhere steer money to border regions and poorer areas. In 2011 the state told the court it had stopped using the old classifications.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>The Supreme Court ruled the 1998 map unconstitutional in 2006. A contempt motion over slow compliance was dismissed in 2011, once the state said the old classifications were gone.</dd></div>
+              <div><dt>Status</dt><dd>In force.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/en/law/view/506" target="_blank" rel="noopener">Adalah database entry</a></li></ul></div>
+              <button type="button" class="copy" data-copy="priority-areas" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law design" id="national-insurance" data-tier="design" data-topic="economy" data-who="citizens jerusalem westbank gaza">
+          <summary>
+            <span class="law-year">2015–2025</span>
+            <span class="law-head"><h4>Cutting off benefits for security offences</h4><span class="law-sum">Strips social security from people convicted of serious terrorism offences, and from the parents of convicted children. Other serious crimes don’t have this effect.</span></span>
+            <span class="tier">By design</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">National Insurance Law, Amendments 250, 251 and 257</p>
+            
+            <div class="prose"><p>Parents of a minor jailed for a serious terrorism offence can lose child allowances, education grants, work-injury benefits and old-age pensions.</p><p>Another amendment ends work-injury and disability payments to Palestinian workers from the territories, and to their families, if they’re convicted of such offences or designated “terror operatives”. Those workers had paid into the system.</p></div>
+            <dl class="compare"><div><dt>Parents of a child jailed for an ordinary murder</dt><dd>Keep their benefits.</dd></div><div><dt>Parents of a child jailed for a serious terrorism offence</dt><dd>Can lose them.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>One sponsor, Ofir Katz, told a Knesset committee the state should focus “on bereaved families, not on the families of terrorists”.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>In July 2021 the Supreme Court struck down the 2015 version for violating equality. The Knesset passed a reworded one in November 2024, and a petition against it was pending as of November 2025.</dd></div>
+              <div><dt>Status</dt><dd>In force. Follows a 2015 law that the Supreme Court struck down.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel, Palestinians in East Jerusalem, Palestinians in the West Bank, Palestinians in Gaza</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/uploads/uploads/Discriminatory%20Laws%20Report%2024.11.25%20Final.pdf" target="_blank" rel="noopener">Adalah, “Post-7 October: A New Wave of Anti-Palestinian Israeli Laws” (2025)</a></li><li><a href="https://www.adalah.org/en/law/view/594" target="_blank" rel="noopener">Adalah on the 2015 law</a></li></ul></div>
+              <button type="button" class="copy" data-copy="national-insurance" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law design" id="unrwa" data-tier="design" data-topic="economy" data-who="jerusalem westbank gaza refugees">
+          <summary>
+            <span class="law-year">2024</span>
+            <span class="law-head"><h4>Shutting down UNRWA</h4><span class="law-sum">Bans the UN agency for Palestinian refugees from operating in Israel and East Jerusalem, and forbids Israeli officials from any contact with it.</span></span>
+            <span class="tier">By design</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Two laws ending UNRWA’s activity, 28 October 2024</p>
+            
+            <div class="prose"><p>In East Jerusalem the ban is direct: six UNRWA schools with about 800 students were closed in 2025. In Gaza and the West Bank it works indirectly, since visas, crossings and deliveries depend on Israeli officials.</p><p>It belongs on this site because the agency exists to serve Palestinian refugees.</p></div>
+            <dl class="compare"><div><dt>Other UN agencies</dt><dd>Not covered by these laws.</dd></div><div><dt>The agency that runs schools and clinics for Palestinian refugees</dt><dd>Israeli officials may not deal with it.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>Israel says Hamas infiltrated the agency and that some of its staff took part in the 7 October attack. The International Court of Justice said Israel hadn’t substantiated its claim that a significant number of staff belonged to armed groups.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>Israel’s Supreme Court twice refused to suspend the laws. In October 2025 the International Court of Justice advised that Israel must agree to and facilitate relief in Gaza, including by UNRWA. Israel rejected the opinion.</dd></div>
+              <div><dt>Status</dt><dd>In force.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinians in East Jerusalem, Palestinians in the West Bank, Palestinians in Gaza, Palestinian refugees</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/uploads/uploads/Discriminatory%20Laws%20Report%2024.11.25%20Final.pdf" target="_blank" rel="noopener">Adalah, “Post-7 October: A New Wave of Anti-Palestinian Israeli Laws” (2025)</a></li><li><a href="https://www.un.org/unispal/document/icj-press-release-22oct25/" target="_blank" rel="noopener">International Court of Justice press release, 22 October 2025</a></li></ul></div>
+              <button type="button" class="copy" data-copy="unrwa" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+        <details class="law text" id="pa-degrees" data-tier="text" data-topic="economy" data-who="citizens jerusalem">
+          <summary>
+            <span class="law-year">2026</span>
+            <span class="law-head"><h4>Ban on teachers with Palestinian degrees</h4><span class="law-sum">Treats a degree from a Palestinian university in the West Bank or Gaza as no degree at all for teaching jobs. Israeli universities in settlements are unaffected.</span></span>
+            <span class="tier">In the text</span>
+          </summary>
+          <div class="law-body">
+            <p class="formal">Law to Prevent the Employment of Teaching Staff with Academic Degrees from Palestinian Authority Institutions</p>
+            <figure class="statute"><blockquote><p>An institution of higher education located in Judea and Samaria [the West Bank] or the Gaza Strip <mark>that is not an Israeli academic institution</mark> recognized by the Council for Higher Education.</p></blockquote><figcaption>Section 18B(g), State Education Law (who the ban covers)</figcaption></figure>
+            <div class="prose"><p>The ban follows the institution and not anything the teacher has said or done.</p><p>The exception is demanding: a second bachelor’s degree from an Israeli institution, an Israeli teaching certificate, and no finding that the hire would be a “harmful influence”.</p></div>
+            <dl class="compare"><div><dt>Graduate of the Israeli university in Ariel, a West Bank settlement</dt><dd>Qualified to teach.</dd></div><div><dt>Graduate of Birzeit University, also in the West Bank</dt><dd>Legally has no degree for this purpose.</dd></div></dl>
+            <dl class="facts">
+              <div><dt>The case for it</dt><dd>The law says its purpose is “to prevent the harmful influence of the Palestinian Authority, which is hostile to the State of Israel and its values”. Sponsors say students there are exposed to incitement.</dd></div>
+              <div><dt>Courts and reviews</dt><dd>ACRI said the Knesset committee wasn’t shown a single study or data point demonstrating harm to pupils. The attorney general opposed the bill at an early stage.</dd></div>
+              <div><dt>Status</dt><dd>In force. Passed in January 2026. Teachers already employed are exempt.</dd></div>
+              <div><dt>Who it affects</dt><dd>Palestinian citizens of Israel, Palestinians in East Jerusalem</dd></div>
+            </dl>
+            <div class="law-foot">
+              <div class="sources"><h5>Sources</h5><ul><li><a href="https://www.adalah.org/en/law/view/622" target="_blank" rel="noopener">Adalah database entry, with text</a></li><li><a href="https://www.ynetnews.com/article/2iqqiaaqt" target="_blank" rel="noopener">Ynet on the vote</a></li><li><a href="https://www.english.acri.org.il/post/disqualifying-teachers-with-degrees-from-the-palestinian-authority" target="_blank" rel="noopener">ACRI’s objection</a></li></ul></div>
+              <button type="button" class="copy" data-copy="pa-degrees" hidden>Copy link</button>
+            </div>
+          </div>
+        </details>
+      </section>
+      <p id="empty" class="empty" hidden>No laws match. Try fewer filters or a different word.</p>
+    </section>
+
+    <section aria-labelledby="ap-h" id="apartheid">
+      <h2 id="ap-h">Is it apartheid?</h2>
+      <p class="intro">Apartheid is a crime with a legal definition, and a system doesn’t have to look like South Africa’s to meet it. Two treaties define it. Israel hasn’t joined either, though it has ratified the UN convention against racial discrimination, which also bans apartheid.</p>
+      <figure class="statute wide"><blockquote><p>“The crime of apartheid” means inhumane acts … committed in the context of <mark>an institutionalized regime of systematic oppression and domination</mark> by one racial group over any other racial group or groups and committed <mark>with the intention of maintaining that regime</mark>.</p></blockquote><figcaption><a href="https://www.icc-cpi.int/sites/default/files/2024-05/Rome-Statute-eng.pdf" target="_blank" rel="noopener">Rome Statute of the International Criminal Court</a>, Article 7(2)(h)</figcaption></figure>
+      <h3>Element by element</h3>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Arguments for and against each element of the definition"><table class="elements"><thead><tr><th scope="col">Element</th><th scope="col">The argument that it’s met</th><th scope="col">The argument that it isn’t</th></tr></thead><tbody><tr><th scope="row">Inhumane acts</th><td data-label="The argument that it’s met">Rights groups point to deportation, imprisonment without trial, denial of residency and large-scale dispossession. Several laws here authorise exactly those.</td><td data-label="The argument that it isn’t">Israel says each measure answers a security threat or a legal dispute, and is open to review by judges.</td></tr><tr><th scope="row">An institutionalised regime</th><td data-label="The argument that it’s met">These are statutes, regulations and military orders that refer to one another, and governments of left and right have kept them in place.</td><td data-label="The argument that it isn’t">Israel treats its own territory and the West Bank as separate situations. In one, Arab citizens vote and sit in parliament and on the Supreme Court. The other, it says, is a dispute to be settled by negotiation.</td></tr><tr><th scope="row">Domination by one racial group over another</th><td data-label="The argument that it’s met">The <a href="#nation-state">Nation-State Law</a> reserves national self-determination for one people. International law defines race broadly, to include descent and national or ethnic origin.</td><td data-label="The argument that it isn’t">Critics of the charge say this is a conflict between two nations, in which the line is citizenship and not race.</td></tr><tr><th scope="row">Intent to maintain it</th><td data-label="The argument that it’s met">Supporters of the finding cite stated aims, such as <a href="#nation-state">Jewish settlement as a national value</a>, and duration: more than fifty years in the West Bank.</td><td data-label="The argument that it isn’t">This is the most disputed part. At the International Court of Justice, Judge Georg Nolte argued for a standard of intent that Human Rights Watch calls nearly impossible to prove.</td></tr></tbody></table></div>
+      <h3>The older treaty’s list of rights</h3>
+      <p>Article II of the <a href="https://treaties.un.org/doc/publication/unts/volume%201015/volume-1015-i-14861-english.pdf" target="_blank" rel="noopener">1973 Apartheid Convention</a> lists acts that count as apartheid when their purpose is to keep one racial group dominant. The laws here bear on at least ten of the rights it protects. That shows how broad the restrictions are. It doesn’t by itself prove the purpose.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Rights in the Apartheid Convention and the laws that bear on them"><table class="convention"><thead><tr><th scope="col">What the convention protects</th><th scope="col">Laws here that bear on it</th></tr></thead><tbody><tr><th scope="row">The right to leave and to return to their country</th><td data-label="Laws here that bear on it"><a href="#law-of-return">Law of Return</a>, <a href="#citizenship-law">Citizenship Law</a>, <a href="#west-bank-residency">West Bank registry</a></td></tr><tr><th scope="row">The right to a nationality</th><td data-label="Laws here that bear on it"><a href="#citizenship-law">Citizenship Law</a>, <a href="#revocation-2023">revocation law</a></td></tr><tr><th scope="row">Freedom of movement and residence</th><td data-label="Laws here that bear on it"><a href="#seam-zone">Seam Zone permits</a>, <a href="#closed-settlements">closed settlements</a>, <a href="#jerusalem-residency">East Jerusalem residency</a>, <a href="#admissions-committees">admissions committees</a>, <a href="#deport-families">deportation of relatives</a></td></tr><tr><th scope="row">Taking part in political life</th><td data-label="Laws here that bear on it"><a href="#settler-vote">voting in the West Bank</a>, <a href="#section-7a">party bans</a>, <a href="#bedouin-council">postponed local elections</a></td></tr><tr><th scope="row">Freedom of opinion and expression</th><td data-label="Laws here that bear on it"><a href="#nakba-law">Nakba Law</a>, <a href="#counter-terrorism">speech offences</a>, <a href="#teacher-dismissal">teacher dismissals</a></td></tr><tr><th scope="row">Peaceful assembly and association</th><td data-label="Laws here that bear on it"><a href="#military-order-101">Military Order 101</a></td></tr><tr><th scope="row">Work and education</th><td data-label="Laws here that bear on it"><a href="#pa-degrees">ban on Palestinian degrees</a>, <a href="#unrwa">UNRWA laws</a>, <a href="#soldier-benefits">service-linked benefits</a></td></tr><tr><th scope="row">Freedom from arbitrary arrest</th><td data-label="Laws here that bear on it"><a href="#administrative-detention">administrative detention</a>, <a href="#unlawful-combatants">Unlawful Combatants Law</a></td></tr><tr><th scope="row">No expropriation of a group’s land</th><td data-label="Laws here that bear on it"><a href="#absentees-property">Absentees’ Property Law</a>, <a href="#land-acquisition">Land Acquisition Law</a>, <a href="#expropriation-2010">2010 amendment</a></td></tr><tr><th scope="row">No division of the population along racial lines</th><td data-label="Laws here that bear on it"><a href="#emergency-regulations">two legal systems</a>, <a href="#west-bank-planning">separate planning</a>, <a href="#west-bank-state-land">state land</a></td></tr></tbody></table></div>
+      <h3>Who has reached a conclusion</h3>
+      <dl class="verdicts"><div><dt>B’Tselem (Israel), January 2021</dt><dd>Found one apartheid regime between the Jordan River and the Mediterranean. <a href="https://www.btselem.org/publications/fulltext/202101_this_is_apartheid" target="_blank" rel="noopener">Report</a></dd></div><div><dt>Human Rights Watch, April 2021</dt><dd>Found the crimes of apartheid and persecution, with apartheid occurring in the occupied territory. <a href="https://www.hrw.org/report/2021/04/27/threshold-crossed/israeli-authorities-and-crimes-apartheid-and-persecution" target="_blank" rel="noopener">Report</a></dd></div><div><dt>Amnesty International, February 2022</dt><dd>Found apartheid wherever Israel controls Palestinians’ rights, including inside Israel. <a href="https://www.amnesty.org/en/documents/mde15/5141/2022/en/" target="_blank" rel="noopener">Report</a></dd></div><div><dt>International Court of Justice, July 2024</dt><dd>Found that Israel’s separation of settlers and Palestinians in the West Bank and East Jerusalem breaches the treaty article on “racial segregation and apartheid”. It didn’t say which of the two. The opinion is advisory. <a href="https://www.icj-cij.org/case/186" target="_blank" rel="noopener">Case file</a> and <a href="https://www.hrw.org/news/2024/09/19/world-court-findings-israeli-apartheid-wake-call" target="_blank" rel="noopener">Human Rights Watch’s reading</a></dd></div><div><dt>The Israeli government</dt><dd>Rejects the charge as false and antisemitic. In 2022 the foreign minister, Yair Lapid, said Amnesty’s report was divorced from reality. <a href="https://www.algemeiner.com/2022/01/31/lapid-amnesty-report-charging-israel-with-apartheid-is-divorced-from-reality/" target="_blank" rel="noopener">His response</a></dd></div></dl>
+      <h3>What this list supports</h3>
+      <p>The evidence is strongest in the West Bank. Two populations live there under one power, with separate courts, separate planning and separate political rights. Which set applies depends on who you are, and that’s written down in orders and regulations.</p>
+      <p>The case is harder to make inside Israel, where Palestinian citizens vote, hold office and win some cases. Even so, 8 of the laws that affect those citizens draw the line in their own text. “Equal rights for all citizens” isn’t an accurate description of the statute book.</p>
+      <p>Marc’s own answer is in <a href="https://mco.dev/is-israel-an-apartheid-state/" target="_blank" rel="noopener">Is Israel an apartheid state?</a></p>
+    </section>
+
+    <section aria-labelledby="push-h" id="limits">
+      <h2 id="push-h">What pushes the other way</h2>
+      <p class="intro">A fair account includes the parts of the system that work against the inequality.</p>
+      <ul class="plain-list">
+        <li><strong>Palestinian citizens vote, and it matters.</strong> Arab-led parties won 19 of 120 seats on 27 October 2026. The minority government sworn in on 10 December <a href="https://www.ajc.org/news/israels-2026-election-what-to-know-about-gadi-eisenkots-new-government" target="_blank" rel="noopener">relies on their support</a>.</li>
+        <li><strong>The Supreme Court sometimes says no.</strong> It struck down <a href="#civil-wrongs">broad immunity for the state</a> in 2006 and <a href="#national-insurance">benefit cuts</a> in 2021, and overturned <a href="#section-7a">the 2026 party bans</a>. But it has left in place far more of the laws on this page than it has struck down.</li>
+        <li><strong>Some laws forbid discrimination.</strong> Even the <a href="#admissions-committees">Admissions Committees Law</a> bans rejecting people for race, religion or nationality.</li>
+        <li><strong>The threats are real.</strong> Many of these laws followed attacks that killed Israeli civilians, above all the Second Intifada and 7 October 2023. That explains their timing. It doesn’t explain why so many exempt or overlook Jewish attackers.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="method-h" id="method">
+      <h2 id="method-h">Method and limits</h2>
+      <div class="prose">
+        <p><strong>What’s included.</strong> Laws, regulations and military orders that affect Palestinians’ rights and are unequal in their words, their design or their use. A few entries cover an official policy closely tied to a law.</p>
+        <p><strong>Quotations.</strong> The highlighting is this site’s. Most translations are unofficial and were made or published by Adalah. Only the original has legal force. Where a passage is quoted second-hand, the caption says so.</p>
+        <p><strong>Where the facts come from.</strong> This site leans heavily on two Israeli groups: Adalah, a legal centre for Arab minority rights, and the Association for Civil Rights in Israel. Both argue these cases in court, so they’re expert and also partisan. <a href="https://ngo-monitor.org/reports/adalah_s_database_of_laws_imagining_racism_to_demonize_israel_/" target="_blank" rel="noopener">NGO Monitor</a> disputes that many of the laws on Adalah’s list are discriminatory.</p>
+        <p><strong>The case for each law.</strong> Some of these are the government’s own arguments. Where none was found, the entry gives the argument supporters usually make.</p>
+        <p><strong>What may be out of date.</strong> Much of the detail about military orders comes from a 2014 study. The date is given where it matters most.</p>
+        <p><strong>What’s missing.</strong> <a href="https://www.adalah.org/en/law/index" target="_blank" rel="noopener">Adalah’s database</a> lists more laws than this site does. Left out are laws on NGOs, boycotts and broadcasting that also affect many other people, laws about symbols such as the flag, and policies that aren’t tied to a law, such as the cancellation of most work permits since October 2023. The conduct of the war in Gaza is outside its scope.</p>
+        <p><strong>Who wrote it.</strong> It was researched and drafted with AI, and no lawyer has reviewed it. It isn’t legal advice. If something looks wrong, check the linked source and <a href="https://mco.dev/">tell Marc</a>.</p>
+      </div>
+    </section>
+
+    <footer class="copyright"><p>© 2026 Marc Cohen</p></footer>
+  </main>
+
+  <dialog id="settings" aria-labelledby="settings-title" closedby="any">
+    <header class="dialog-head"><h2 id="settings-title">Settings</h2></header>
+    <div class="dialog-body">
+      <fieldset class="field">
+        <legend>Appearance</legend>
+        <div class="segmented" id="scheme">
+          <label><input type="radio" name="scheme" value="light dark"><span>System</span></label>
+          <label><input type="radio" name="scheme" value="light"><span>Light</span></label>
+          <label><input type="radio" name="scheme" value="dark"><span>Dark</span></label>
+        </div>
+      </fieldset>
+    </div>
+    <form method="dialog" class="dialog-foot"><button class="primary-btn">Done</button></form>
+  </dialog>
+</body>
+</html>

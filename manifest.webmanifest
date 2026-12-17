@@ -1,0 +1,16 @@
+{
+  "id": "/laws/",
+  "name": "Unequal by Law",
+  "short_name": "Unequal by Law",
+  "description": "Israeli laws and military orders that treat Palestinians differently: what each one does, how Israel justifies it and what the courts decided.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f8f6",
+  "theme_color": "#23314f",
+  "categories": ["news", "education", "government"],
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
