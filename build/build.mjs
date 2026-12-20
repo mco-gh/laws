@@ -127,7 +127,7 @@ const html = `<!doctype html>
   <header class="topbar">
     <div class="brand-wrap">
       <a class="brand" href="./"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="12.5" width="17" height="7" rx="1.5" class="hl"/><path d="M5 8h22M8 16h11M5 24h14"/></svg><span>${title}</span></a>
-      <p class="credit">Made with ❤️ by <a href="https://mco.dev/">Marc</a><a class="apps-link" href="https://mco.dev/apps/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>All apps</a></p>
+      <p class="credit">Made with ❤️ by <a href="https://mco.dev/">Marc</a><span class="credit-links"><a class="apps-link" href="https://mco.dev/apps/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>All apps</a><a class="apps-link" href="https://mco.dev/privacy/#laws" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l7 2.6v5.4c0 4.3-2.9 7.6-7 9-4.1-1.4-7-4.7-7-9V6.1z"/></svg>Privacy</a></span></p>
     </div>
     <nav class="header-actions" aria-label="On this page">
       <a class="text-link" href="#patterns">Analysis</a>

@@ -55,6 +55,7 @@ h1 mark { background: linear-gradient(var(--hl), var(--hl)) 0 72% / 100% 74% no-
 .logo .hl { fill: var(--hl); stroke: none; }
 .credit { color: var(--muted); font-size: 0.82rem; }
 .credit a { color: inherit; }
+.credit-links { display: flex; flex-wrap: wrap; column-gap: 0.9em; }
 .apps-link { display: flex; align-items: center; gap: 0.3rem; inline-size: fit-content; text-decoration: none; }
 .apps-link:hover { text-decoration: underline; }
 .apps-link svg { inline-size: 1em; block-size: 1em; }
