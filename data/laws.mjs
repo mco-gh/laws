@@ -287,7 +287,7 @@ export const laws = [
     compare: [['Settler who assaults someone in Hebron', 'A civilian judge and Israeli criminal law.'], ['Palestinian who does the same', 'A military judge and military orders.']],
     defence: 'Israel says it can’t apply its law to the whole territory without annexing it, that the law of occupation provides for military courts, and that its citizens shouldn’t lose their rights by crossing a line. The International Court of Justice said in 2024 that the settlements themselves are illegal.',
     courts: 'In June 2022 the renewal was voted down, which helped bring down the government. The dissolution of the Knesset extended the regulations automatically, and they were renewed in January 2023.',
-    sources: [ACRI('pp. 15–18'), ['Middle East Monitor / Anadolu on the 2023 renewal', 'https://www.middleeastmonitor.com/20230125-israel-passes-emergency-regulations-bill-for-west-bank-settlers/'], ['Verfassungsblog on the 2022 crisis (PDF)', 'https://verfassungsblog.de/wp-content/uploads/publishgoods-pdf/66069/hanging-by-a-thread.pdf']],
+    sources: [ACRI('pp. 15–18'), ['Middle East Monitor / Anadolu on the 2023 renewal', 'https://www.middleeastmonitor.com/20230125-israel-passes-emergency-regulations-bill-for-west-bank-settlers/'], ['Verfassungsblog on the 2022 crisis', 'https://verfassungsblog.de/hanging-by-a-thread/']],
   },
   {
     id: 'military-detention', topic: 'justice', tier: 'design', year: '1970 / 2009', title: 'Arrest and trial under military orders', formal: 'Order Concerning Security Provisions (Military Order 1651)',
